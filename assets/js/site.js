@@ -2,16 +2,17 @@
   SHARED SITE PARTS
   - The header (navigation) and footer are written ONCE here and added to
     every page automatically. To add a page to the menu, add it to NAV_LINKS.
-  - The mobile menu button and the home-page quiz also live here.
+  - Also here: the mobile menu, scroll animations, image placeholders,
+    the symptom word cloud filter, the recovery checklist, and the home quiz.
 */
 
-const SITE_NAME = 'Beyond the Impact'; // TODO: your team's brand name
-const SITE_TAGLINE = 'Understanding traumatic brain injury';
+const SITE_NAME = 'TBI';
+const SITE_TAGLINE = 'A Center for Information';
 
 const NAV_LINKS = [
   { key: 'home',        label: 'Home',                href: 'index.html' },
-  { key: 'experiences', label: 'Experiences',         href: 'experiences.html' },
   { key: 'medical',     label: 'Medical Information', href: 'medical.html' },
+  { key: 'experiences', label: 'First Hand Stories',  href: 'experiences.html' },
   { key: 'research',    label: 'Research',            href: 'research.html' },
   { key: 'resources',   label: 'Resources',           href: 'resources.html' },
 ];
@@ -26,30 +27,29 @@ function renderHeader() {
     const isActive = l.key === active;
     const base = mobile
       ? 'block rounded-lg px-3 py-2 text-base font-medium'
-      : 'rounded-lg px-3 py-2 text-sm font-medium transition-colors';
+      : 'rounded-full px-4 py-2 text-sm font-semibold transition-colors';
     const state = isActive
-      ? 'bg-brand-50 text-brand-700'
-      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900';
+      ? 'bg-white text-brand-800'
+      : 'text-brand-100 hover:bg-white/10 hover:text-white';
     return `<a href="${l.href}" class="${base} ${state}" ${isActive ? 'aria-current="page"' : ''}>${l.label}</a>`;
   };
 
   slot.outerHTML = `
-  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
+  <header class="sticky top-0 z-50 bg-brand-900/95 shadow-lg backdrop-blur">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:rounded focus:bg-white focus:px-3 focus:py-2">Skip to content</a>
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6" aria-label="Main">
-      <a href="index.html" class="flex items-center gap-2">
-        <!-- TODO: replace this circle with your logo image, e.g. <img src="assets/images/logo.svg" class="h-9 w-9" alt=""> -->
-        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-brand-600 font-display text-lg font-bold text-white">B</span>
-        <span class="font-display text-lg font-semibold text-slate-900">${SITE_NAME}</span>
+      <a href="index.html" class="group flex items-baseline gap-3">
+        <span class="font-display text-2xl font-bold text-white">${SITE_NAME}</span>
+        <span class="hidden text-xs uppercase tracking-[0.2em] text-brand-300 sm:inline">${SITE_TAGLINE}</span>
       </a>
-      <div class="hidden items-center gap-1 md:flex">
+      <div class="hidden items-center gap-1 lg:flex">
         ${NAV_LINKS.map(l => link(l, false)).join('')}
       </div>
-      <button id="menu-button" class="rounded-lg p-2 text-slate-600 hover:bg-slate-100 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <button id="menu-button" class="rounded-lg p-2 text-white hover:bg-white/10 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </nav>
-    <div id="mobile-menu" class="hidden border-t border-slate-200 px-4 py-3 md:hidden">
+    <div id="mobile-menu" class="hidden border-t border-white/10 px-4 py-3 lg:hidden">
       ${NAV_LINKS.map(l => link(l, true)).join('')}
     </div>
   </header>`;
@@ -69,31 +69,114 @@ function renderFooter() {
   const year = new Date().getFullYear();
 
   slot.outerHTML = `
-  <footer class="mt-24 border-t border-slate-200 bg-slate-50">
-    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-3">
+  <footer class="bg-brand-900 text-brand-100">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
       <div>
-        <p class="font-display text-lg font-semibold text-slate-900">${SITE_NAME}</p>
-        <p class="mt-2 text-sm text-slate-600">${SITE_TAGLINE}. A student science-communication project.</p>
+        <p class="font-display text-3xl font-bold text-white">${SITE_NAME}</p>
+        <p class="mt-1 text-sm uppercase tracking-[0.2em] text-brand-300">${SITE_TAGLINE}</p>
+        <p class="mt-4 text-sm text-brand-200">A student science-communication project about traumatic brain injury.</p>
       </div>
       <div>
-        <p class="text-sm font-semibold text-slate-900">Explore</p>
-        <ul class="mt-2 space-y-1 text-sm">
-          ${NAV_LINKS.map(l => `<li><a class="text-slate-600 hover:text-brand-700" href="${l.href}">${l.label}</a></li>`).join('')}
+        <p class="text-sm font-semibold text-white">Explore</p>
+        <ul class="mt-3 space-y-2 text-sm">
+          ${NAV_LINKS.map(l => `<li><a class="hover:text-white" href="${l.href}">${l.label}</a></li>`).join('')}
         </ul>
       </div>
-      <div class="rounded-xl border border-accent-400 bg-accent-100 p-4 text-sm text-slate-800">
-        <p class="font-semibold">This site is for education, not medical advice.</p>
-        <p class="mt-1">If someone has a head injury and symptoms are getting worse, call 911 or go to the emergency room.</p>
+      <div class="rounded-2xl bg-white/5 p-5 text-sm ring-1 ring-white/10">
+        <p class="font-semibold text-white">This site is for education, not medical advice.</p>
+        <p class="mt-2">If someone has a head injury and their symptoms are getting worse, call 911 or go to the emergency room.</p>
       </div>
     </div>
-    <div class="border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-      © ${year} ${SITE_NAME} · <!-- TODO: team member names --> Team names here · Course name here
+    <div class="border-t border-white/10 py-5 text-center text-xs text-brand-300">
+      © ${year} ${SITE_NAME}: ${SITE_TAGLINE} · <!-- TODO: team member names --> Team names here
     </div>
   </footer>`;
 }
 
+/* ---------- Scroll-in animation ----------
+   Add data-reveal to any element to have it fade up as it scrolls into view. */
+function setupReveal() {
+  const els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) return;
+  els.forEach(el => el.classList.add('opacity-0', 'translate-y-6', 'transition', 'duration-700', 'ease-out'));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.remove('opacity-0', 'translate-y-6');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  els.forEach(el => io.observe(el));
+}
+
+/* ---------- Image placeholders ----------
+   <img data-placeholder="What goes here" src="assets/images/file.jpg">
+   If the image file hasn't been uploaded yet, a dashed placeholder box shows
+   instead. Upload a file with that exact name and the image appears. */
+function setupImagePlaceholders() {
+  document.querySelectorAll('img[data-placeholder]').forEach(img => {
+    const swap = () => {
+      const box = document.createElement('div');
+      box.className = 'flex h-full min-h-[14rem] w-full items-center justify-center rounded-2xl border-2 border-dashed border-brand-300 bg-brand-50 p-6 text-center text-sm text-brand-700';
+      box.innerHTML = `<span><strong class="block">${img.dataset.placeholder}</strong><span class="mt-1 block opacity-70">Upload: ${img.getAttribute('src')}</span></span>`;
+      img.replaceWith(box);
+    };
+    if (img.complete && img.naturalWidth === 0) swap();
+    else img.addEventListener('error', swap);
+  });
+}
+
+/* ---------- Symptom word cloud filter (medical page) ---------- */
+function setupWordCloud() {
+  const cloud = document.getElementById('symptom-cloud');
+  if (!cloud) return;
+  const buttons = document.querySelectorAll('[data-filter]');
+  buttons.forEach(btn => btn.addEventListener('click', () => {
+    const f = btn.dataset.filter;
+    buttons.forEach(b => {
+      const on = b === btn;
+      b.classList.toggle('bg-brand-700', on);
+      b.classList.toggle('text-white', on);
+      b.classList.toggle('bg-white', !on);
+      b.classList.toggle('text-brand-800', !on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    cloud.querySelectorAll('[data-group]').forEach(w => {
+      const show = f === 'all' || w.dataset.group === f;
+      w.classList.toggle('opacity-20', !show);
+      w.classList.toggle('blur-[1px]', !show);
+      w.classList.toggle('scale-110', show && f !== 'all');
+    });
+  }));
+}
+
+/* ---------- Recovery checklist (medical page) ---------- */
+function setupChecklist() {
+  const list = document.getElementById('recovery-checklist');
+  if (!list) return;
+  const boxes = list.querySelectorAll('input[type=checkbox]');
+  const bar = document.getElementById('recovery-progress');
+  const label = document.getElementById('recovery-count');
+  const update = () => {
+    const done = [...boxes].filter(b => b.checked).length;
+    bar.style.width = `${(done / boxes.length) * 100}%`;
+    label.textContent = `${done} of ${boxes.length}`;
+  };
+  boxes.forEach(b => b.addEventListener('change', update));
+  update();
+}
+
+/* ---------- Quote carousel (home page) ---------- */
+function setupCarousel() {
+  const track = document.getElementById('quote-track');
+  if (!track) return;
+  const step = () => track.querySelector('figure').offsetWidth + 24;
+  document.getElementById('quote-prev')?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+  document.getElementById('quote-next')?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+}
+
 /* ---------- Quiz (home page) ----------
-   Gamification + public feedback. Edit the questions below.
    Each question: text, options, the index of the correct option (0 = first),
    and a short plain-language explanation. Check facts against your sources.
 */
@@ -110,6 +193,12 @@ const QUIZ = [
     answer: 1,
     explain: 'Most concussions happen without anyone being knocked out.',
   },
+  {
+    q: 'Which of these is a common concussion symptom?',
+    options: ['Sensitivity to light', 'A sore throat', 'A rash'],
+    answer: 0,
+    explain: 'Light sensitivity, headaches, and confusion are among the most common symptoms. See the Medical Information page for more.',
+  },
   // TODO: add more questions, e.g.
   // { q: '...', options: ['A', 'B', 'C'], answer: 2, explain: '...' },
 ];
@@ -122,20 +211,23 @@ function renderQuiz() {
   const show = () => {
     if (i >= QUIZ.length) {
       root.innerHTML = `
-        <p class="font-display text-2xl font-semibold text-slate-900">You got ${score} of ${QUIZ.length}!</p>
-        <p class="mt-2 text-slate-600">Want to learn more? Visit the <a class="font-medium text-brand-700 underline" href="medical.html">Medical Information</a> page.</p>
-        <button class="mt-6 rounded-lg bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700" id="quiz-restart">Try again</button>`;
+        <p class="font-display text-3xl font-bold text-white">You got ${score} of ${QUIZ.length}!</p>
+        <p class="mt-2 text-brand-100">Want to learn more? Visit the <a class="font-semibold text-accent-300 underline" href="medical.html">Medical Information</a> page.</p>
+        <button class="mt-6 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400" id="quiz-restart">Try again</button>`;
       document.getElementById('quiz-restart').onclick = () => { i = 0; score = 0; show(); };
       return;
     }
     const item = QUIZ[i];
     root.innerHTML = `
-      <p class="text-sm font-medium text-brand-700">Question ${i + 1} of ${QUIZ.length}</p>
-      <p class="mt-2 font-display text-xl font-semibold text-slate-900">${item.q}</p>
-      <div class="mt-5 grid gap-3 sm:grid-cols-2">
-        ${item.options.map((o, n) => `<button data-n="${n}" class="quiz-opt rounded-lg border border-slate-300 bg-white px-4 py-3 text-left font-medium hover:border-brand-500 hover:bg-brand-50">${o}</button>`).join('')}
+      <div class="flex items-center justify-between text-sm font-semibold text-brand-200">
+        <span>Question ${i + 1} of ${QUIZ.length}</span>
+        <span class="flex gap-1">${QUIZ.map((_, n) => `<span class="h-1.5 w-6 rounded-full ${n <= i ? 'bg-accent-400' : 'bg-white/20'}"></span>`).join('')}</span>
       </div>
-      <div id="quiz-feedback" class="mt-5"></div>`;
+      <p class="mt-4 font-display text-2xl font-bold text-white">${item.q}</p>
+      <div class="mt-6 grid gap-3 sm:grid-cols-${Math.min(item.options.length, 3)}">
+        ${item.options.map((o, n) => `<button data-n="${n}" class="quiz-opt rounded-xl bg-white/10 px-4 py-3 text-left font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20">${o}</button>`).join('')}
+      </div>
+      <div id="quiz-feedback" class="mt-6"></div>`;
 
     root.querySelectorAll('.quiz-opt').forEach(btn => {
       btn.onclick = () => {
@@ -143,14 +235,14 @@ function renderQuiz() {
         if (correct) score++;
         root.querySelectorAll('.quiz-opt').forEach(b => {
           b.disabled = true;
-          b.classList.remove('hover:border-brand-500', 'hover:bg-brand-50');
-          if (Number(b.dataset.n) === item.answer) b.classList.add('border-brand-600', 'bg-brand-50');
+          b.classList.remove('hover:bg-white/20');
+          if (Number(b.dataset.n) === item.answer) b.classList.add('!bg-emerald-500/30', 'ring-emerald-300');
         });
-        if (!correct) btn.classList.add('border-red-400', 'bg-red-50');
+        if (!correct) btn.classList.add('!bg-accent-500/30', 'ring-accent-300');
         document.getElementById('quiz-feedback').innerHTML = `
-          <p class="font-semibold ${correct ? 'text-brand-700' : 'text-red-700'}">${correct ? 'Correct!' : 'Not quite.'}</p>
-          <p class="mt-1 text-slate-700">${item.explain}</p>
-          <button id="quiz-next" class="mt-4 rounded-lg bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700">${i + 1 < QUIZ.length ? 'Next question' : 'See my score'}</button>`;
+          <p class="font-semibold ${correct ? 'text-emerald-300' : 'text-accent-300'}">${correct ? 'Correct!' : 'Not quite.'}</p>
+          <p class="mt-1 text-brand-100">${item.explain}</p>
+          <button id="quiz-next" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < QUIZ.length ? 'Next question' : 'See my score'}</button>`;
         document.getElementById('quiz-next').onclick = () => { i++; show(); };
       };
     });
@@ -160,4 +252,9 @@ function renderQuiz() {
 
 renderHeader();
 renderFooter();
+setupImagePlaceholders();
+setupReveal();
+setupWordCloud();
+setupChecklist();
+setupCarousel();
 renderQuiz();
