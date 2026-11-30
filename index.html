@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/tailwind-config.js?v=3"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="home"></div>
@@ -27,7 +27,7 @@
             <span class="h-2 w-2 rounded-full bg-accent-400"></span> A Center for Information
           </p>
           <h1 class="mt-6 font-display text-5xl font-extrabold leading-[1.05] sm:text-6xl lg:text-7xl">
-            Traumatic Brain <span class="bg-gradient-to-r from-accent-400 to-brand-300 bg-clip-text text-transparent">Injuries</span>
+            Traumatic Brain <span class="text-accent-400">Injuries</span>
           </h1>
           <p class="mt-6 max-w-xl text-lg text-brand-100">
             What happens to the brain, how to spot the signs, what recovery looks like, and the people whose lives a brain injury has changed.
@@ -39,7 +39,7 @@
         </div>
 
         <figure class="relative" data-reveal>
-          <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-brand-500/50 to-accent-500/40 blur-xl"></div>
+          <div class="absolute -inset-3 rounded-[2rem] bg-[linear-gradient(135deg,rgba(106,76,192,.5),rgba(232,101,127,.4))] blur-xl"></div>
           <div class="relative overflow-hidden rounded-3xl bg-black ring-1 ring-white/20">
             <img src="assets/images/brain-scans.jpg" data-placeholder="Brain scan images" alt="A grid of MRI brain scans with highlighted areas of injury" class="aspect-[4/3] w-full object-cover">
           </div>
@@ -130,7 +130,7 @@
           <h2 class="mt-2 font-display text-4xl font-bold text-brand-900">Test what you know</h2>
           <p class="mt-4 text-lg text-slate-600">Three quick questions about concussions. No sign-up, and your score isn't saved.</p>
         </div>
-        <div id="quiz" class="rounded-3xl bg-gradient-to-br from-brand-800 to-brand-600 p-8 shadow-2xl shadow-brand-900/30 lg:col-span-3" data-reveal></div>
+        <div id="quiz" class="rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] p-8 shadow-2xl shadow-brand-900/30 lg:col-span-3" data-reveal></div>
       </div>
     </section>
 
@@ -165,6 +165,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js"></script>
+  <script src="assets/js/site.js?v=3"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js"></script>
+  <script src="assets/js/tailwind-config.js?v=3"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="medical"></div>
@@ -52,7 +52,7 @@
                <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
                  title="Interview with physician assistant Alanna De Sibour" allowfullscreen></iframe>
              </div> -->
-        <div class="relative flex aspect-video items-center justify-center overflow-hidden rounded-3xl bg-gradient-to-br from-brand-800 to-brand-600 shadow-2xl" data-reveal>
+        <div class="relative flex aspect-video items-center justify-center overflow-hidden rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] shadow-2xl" data-reveal>
           <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(232,101,127,0.35),transparent_50%)]"></div>
           <div class="relative text-center text-white">
             <span class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
@@ -113,7 +113,7 @@
             <p class="text-sm font-semibold text-brand-600"><span id="recovery-count">0 of 8</span> done</p>
           </div>
           <div class="mt-4 h-2 overflow-hidden rounded-full bg-brand-100">
-            <div id="recovery-progress" class="h-full w-0 rounded-full bg-gradient-to-r from-brand-500 to-accent-500 transition-all duration-500"></div>
+            <div id="recovery-progress" class="h-full w-0 rounded-full bg-[linear-gradient(90deg,#6a4cc0,#e8657f)] transition-all duration-500"></div>
           </div>
           <ul class="mt-6 grid gap-3 sm:grid-cols-2">
             <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span><strong>Rest</strong></span></label></li>
@@ -128,7 +128,7 @@
         </div>
 
         <!-- Warning -->
-        <div class="flex flex-col justify-between rounded-3xl bg-gradient-to-br from-accent-500 to-accent-600 p-8 text-white shadow-xl shadow-accent-500/20 lg:col-span-2" data-reveal>
+        <div class="flex flex-col justify-between rounded-3xl bg-[linear-gradient(135deg,#e8657f,#cf4a65)] p-8 text-white shadow-xl shadow-accent-500/20 lg:col-span-2" data-reveal>
           <div>
             <span class="text-4xl">⚠️</span>
             <p class="mt-4 font-display text-2xl font-bold">Getting worse instead of better?</p>
@@ -189,6 +189,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js"></script>
+  <script src="assets/js/site.js?v=3"></script>
 </body>
 </html>
