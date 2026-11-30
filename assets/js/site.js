@@ -118,7 +118,8 @@ function setupImagePlaceholders() {
   document.querySelectorAll('img[data-placeholder]').forEach(img => {
     const swap = () => {
       const box = document.createElement('div');
-      box.className = 'flex h-full min-h-[14rem] w-full items-center justify-center rounded-2xl border-2 border-dashed border-brand-300 bg-brand-50 p-6 text-center text-sm text-brand-700';
+      // keep the image's own size/position classes so the box sits where the image would
+      box.className = `${img.className.replace('object-cover', '')} relative flex min-h-[14rem] items-center justify-center border-2 border-dashed border-brand-300 bg-brand-50 p-6 text-center text-sm text-brand-700`;
       box.innerHTML = `<span><strong class="block">${img.dataset.placeholder}</strong><span class="mt-1 block opacity-70">Upload: ${img.getAttribute('src')}</span></span>`;
       img.replaceWith(box);
     };
