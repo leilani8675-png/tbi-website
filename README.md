@@ -1,7 +1,10 @@
-# Beyond the Impact: TBI Website
+# TBI: A Center for Information
 
 A plain-language website about Traumatic Brain Injury (TBI) for a team science-communication project.
-"Beyond the Impact" is a placeholder name. Change it in `assets/js/site.js` (`SITE_NAME`) and in each page's `<title>`.
+Live site: https://leilani8675-png.github.io/tbi-website/
+
+The brand (name, purple and coral colors, Playfair Display and Open Sans fonts) comes from the team's Google Sites draft.
+The name lives in `assets/js/site.js` (`SITE_NAME`, `SITE_TAGLINE`), and colors and fonts in `assets/js/tailwind-config.js`.
 
 ## Technology (and why)
 
@@ -9,20 +12,20 @@ A plain-language website about Traumatic Brain Injury (TBI) for a team science-c
 |---|---|---|
 | Pages | Plain **HTML** files | Nothing to install. Every AI tool writes it well. Open a file in a browser to see it. |
 | Styling | **Tailwind CSS** (loaded from a CDN link) | You style things by adding classes like `text-lg font-bold` right in the HTML, so prompts like "make this heading bigger" turn into small, easy edits. |
-| Small features | Plain **JavaScript** (`assets/js/site.js`) | Shared header and footer, the mobile menu, and the quiz. |
+| Small features | Plain **JavaScript** (`assets/js/site.js`) | Shared header and footer, mobile menu, scroll animations, symptom word-cloud filter, recovery checklist, quote carousel, and home quiz. |
 | Hosting | **GitHub Pages** (free) | Gives you a public link like `https://yourname.github.io/tbi-website/` to share with your teacher and classmates. |
 | Videos | **YouTube** (Unlisted) embedded on the page | Keeps the site small. The page adds the context around each video, which the assignment requires. |
-| Feedback | **Google Forms** embedded on the page | Free, and collects responses in a spreadsheet you can quote in your analysis paper. |
+| Feedback | **Google Forms** and **Padlet** embedded on the page | The symptoms quiz (Google Form) and the story wall (Padlet) collect public responses you can quote in your analysis paper. |
 
 ## Folder structure
 
 ```
 tbi-website/
-├── index.html           Home: hero, quick facts, page cards, quiz
-├── experiences.html     Video interviews and stories, plus a "share your story" form
-├── medical.html         What a TBI is, symptoms, when to get help, recovery, sources
-├── research.html        Studies summarized in plain language
-├── resources.html       Links to organizations, plus a feedback survey
+├── index.html           Home: hero, why it matters, quote carousel, mini quiz
+├── medical.html         PA interview, symptom word cloud, recovery checklist, symptoms quiz, prevention
+├── experiences.html     First Hand Stories: featured stories + Padlet story wall
+├── research.html        Lab-to-clinic timeline, papers, big questions, call to action
+├── resources.html       Diagnosis, treatment, and sports protocol links, plus a feedback survey
 ├── assets/
 │   ├── js/
 │   │   ├── tailwind-config.js   Brand colors and fonts (edit here once)
@@ -59,6 +62,10 @@ After editing a file, save it and refresh the browser.
 
 To update the site, upload the changed files again the same way. It goes live within a minute or two.
 
+**If you change `site.js` or `tailwind-config.js`:** browsers may keep showing the old copy. In every `.html` file, bump the number at the end of `site.js?v=4` and `tailwind-config.js?v=4` (to `v=5`, and so on) so visitors get the new version.
+
+**Avoid Tailwind gradient classes** like `bg-gradient-to-r from-... to-...`. Use `bg-[linear-gradient(90deg,#6a4cc0,#e8657f)]` instead (the existing pages show how). Some browser setups render the class version as transparent.
+
 ## Building the site with prompts
 
 Paste the file you want changed into your AI assistant along with a specific request. Prompts that work well:
@@ -80,12 +87,12 @@ Tips:
 
 | Requirement | Where |
 |---|---|
-| Original images, video, infographics, memes (at least 3) | Dashed placeholder boxes on every page. Interview videos are on Experiences. |
-| Narration and character development | Featured interview and story cards on Experiences |
-| Gamification | Quiz on Home |
+| Original images, video, infographics, memes (at least 3) | Symptom and treatment visuals (Medical), lab-to-clinic infographic (Research), image slots (see "Adding images"), interview video slots (Medical, Research) |
+| Narration and character development | Stories on First Hand Stories, PA interview on Medical |
+| Gamification | Mini quiz (Home), symptoms quiz and recovery checklist (Medical) |
 | Branding | Name, logo, colors, and fonts set in `site.js` and `tailwind-config.js` |
-| Public feedback | "Share your story" form (Experiences), survey (Resources), quiz (Home) |
-| Videos hosted with context | Each video sits next to a written introduction, a quote, and a transcript |
+| Public feedback | Padlet story wall (First Hand Stories), symptoms quiz (Medical), survey (Resources) |
+| Videos hosted with context | Each video slot sits next to a written introduction explaining what to watch for |
 
 ## Later upgrade (optional)
 
