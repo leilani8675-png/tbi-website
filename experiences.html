@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiences | Beyond the Impact</title>
+  <meta name="description" content="Video interviews and personal stories from people affected by traumatic brain injury.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body class="bg-white font-sans text-slate-800 antialiased">
+  <div id="site-header" data-active="experiences"></div>
+
+  <main id="main">
+    <section class="bg-brand-50">
+      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <p class="text-sm font-semibold uppercase tracking-widest text-brand-700">Experiences</p>
+        <h1 class="mt-2 font-display text-4xl font-bold text-slate-900 sm:text-5xl">Life after a brain injury</h1>
+        <p class="mt-4 max-w-3xl text-lg text-slate-600">
+          <!-- TODO: intro to the people you interviewed and why their stories matter -->
+          Every brain injury is different. These are the stories of people who have lived it, in their own words.
+        </p>
+      </div>
+    </section>
+
+    <!-- FEATURED INTERVIEW (video with context, as the assignment requires) -->
+    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="grid gap-10 lg:grid-cols-5">
+        <div class="lg:col-span-3">
+          <!-- VIDEO: upload to YouTube (Unlisted is fine), click Share > Embed, and paste the
+               video ID into the src below, replacing VIDEO_ID. -->
+          <div class="aspect-video overflow-hidden rounded-2xl bg-slate-900 shadow-lg">
+            <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+              title="Interview with [Name]" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="lg:col-span-2">
+          <p class="text-sm font-semibold text-brand-700">Featured interview</p>
+          <h2 class="mt-1 font-display text-3xl font-bold text-slate-900">[Name]'s story</h2>
+          <p class="mt-4 text-slate-600">
+            <!-- TODO: context — who this person is, how they were injured, what to listen for -->
+            Who they are, what happened, and what changed. Two or three sentences that set up the video.
+          </p>
+          <blockquote class="mt-6 border-l-4 border-accent-500 pl-4 font-display text-lg italic text-slate-800">
+            "A short, powerful quote from the interview."
+          </blockquote>
+          <details class="mt-6 rounded-lg border border-slate-200 p-4">
+            <summary class="cursor-pointer font-medium text-slate-900">Read the transcript</summary>
+            <p class="mt-3 text-sm text-slate-600">Paste the transcript here (helps accessibility and people who can't play sound).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- MORE STORIES (character development) -->
+    <section class="bg-slate-50 py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 class="font-display text-3xl font-bold text-slate-900">More stories</h2>
+        <div class="mt-8 grid gap-6 md:grid-cols-3">
+          <!-- Copy this <article> block for each story -->
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <div class="flex aspect-video items-center justify-center border-b-2 border-dashed border-slate-300 bg-slate-100 text-sm text-slate-500">Original photo or video</div>
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-wide text-brand-700">Athlete · Age 19</p>
+              <h3 class="mt-1 font-display text-xl font-semibold text-slate-900">[Name]</h3>
+              <p class="mt-2 text-sm text-slate-600">One-paragraph summary of their journey: the injury, the struggle, the turning point.</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <div class="flex aspect-video items-center justify-center border-b-2 border-dashed border-slate-300 bg-slate-100 text-sm text-slate-500">Original photo or video</div>
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-wide text-brand-700">Veteran</p>
+              <h3 class="mt-1 font-display text-xl font-semibold text-slate-900">[Name]</h3>
+              <p class="mt-2 text-sm text-slate-600">One-paragraph summary of their journey: the injury, the struggle, the turning point.</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <div class="flex aspect-video items-center justify-center border-b-2 border-dashed border-slate-300 bg-slate-100 text-sm text-slate-500">Original photo or video</div>
+            <div class="p-6">
+              <p class="text-xs font-semibold uppercase tracking-wide text-brand-700">Caregiver</p>
+              <h3 class="mt-1 font-display text-xl font-semibold text-slate-900">[Name]</h3>
+              <p class="mt-2 text-sm text-slate-600">One-paragraph summary of their journey: the injury, the struggle, the turning point.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHARE YOUR STORY (public feedback) -->
+    <section class="mx-auto max-w-3xl px-4 py-16 text-center sm:px-6">
+      <h2 class="font-display text-3xl font-bold text-slate-900">Share your story</h2>
+      <p class="mt-3 text-slate-600">Has a brain injury touched your life? We'd like to hear from you.</p>
+      <!-- FEEDBACK FORM: create a Google Form, click Send > the < > (embed) tab, and paste the
+           iframe here, replacing the placeholder div below. -->
+      <div class="mt-8 flex h-64 items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 text-slate-500">
+        Embedded Google Form goes here
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
