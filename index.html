@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beyond the Impact | Understanding Traumatic Brain Injury</title>
-  <meta name="description" content="A plain-language guide to traumatic brain injury: real stories, medical basics, research, and resources.">
+  <title>TBI: A Center for Information | Traumatic Brain Injuries</title>
+  <meta name="description" content="A plain-language center for information on traumatic brain injury: real stories, medical basics, research, and resources.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
 </head>
@@ -16,92 +16,151 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="relative overflow-hidden bg-gradient-to-br from-brand-900 via-brand-700 to-brand-600 text-white">
-      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-20 sm:px-6 md:grid-cols-2 md:py-28">
+    <section class="relative overflow-hidden bg-brand-900 text-white">
+      <!-- glowing background shapes -->
+      <div aria-hidden="true" class="pointer-events-none absolute -left-32 -top-32 h-96 w-96 animate-pulse rounded-full bg-brand-500/40 blur-3xl"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute -bottom-40 right-0 h-[28rem] w-[28rem] animate-pulse rounded-full bg-accent-500/25 blur-3xl [animation-delay:1.5s]"></div>
+
+      <div class="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:py-28 lg:grid-cols-2">
         <div>
-          <p class="text-sm font-semibold uppercase tracking-widest text-accent-400">Traumatic Brain Injury</p>
-          <h1 class="mt-3 font-display text-4xl font-bold leading-tight sm:text-5xl">
-            <!-- TODO: your headline -->
-            One hit can change everything. Knowing the signs can change what happens next.
-          </h1>
-          <p class="mt-5 max-w-xl text-lg text-brand-100">
-            <!-- TODO: 1–2 sentence mission statement in plain language -->
-            Real stories, clear science, and practical help for anyone affected by a brain injury.
+          <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1 text-sm font-semibold text-brand-200 ring-1 ring-white/15">
+            <span class="h-2 w-2 rounded-full bg-accent-400"></span> A Center for Information
           </p>
-          <div class="mt-8 flex flex-wrap gap-3">
-            <a href="experiences.html" class="rounded-lg bg-accent-500 px-5 py-3 font-semibold text-slate-900 hover:bg-accent-400">Hear their stories</a>
-            <a href="medical.html" class="rounded-lg border border-white/40 px-5 py-3 font-semibold text-white hover:bg-white/10">Learn the basics</a>
+          <h1 class="mt-6 font-display text-5xl font-extrabold leading-[1.05] sm:text-6xl lg:text-7xl">
+            Traumatic Brain <span class="bg-gradient-to-r from-accent-400 to-brand-300 bg-clip-text text-transparent">Injuries</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg text-brand-100">
+            What happens to the brain, how to spot the signs, what recovery looks like, and the people whose lives a brain injury has changed.
+          </p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="resources.html" class="rounded-full bg-accent-500 px-6 py-3 font-semibold text-brand-900 shadow-lg shadow-accent-500/30 transition hover:-translate-y-0.5 hover:bg-accent-400">Resources</a>
+            <a href="experiences.html" class="rounded-full px-6 py-3 font-semibold text-white ring-1 ring-white/40 transition hover:bg-white/10">Hear their stories →</a>
           </div>
         </div>
-        <!-- IMAGE PLACEHOLDER: replace with an original image, e.g.
-             <img src="assets/images/hero.jpg" alt="Describe the image" class="rounded-2xl shadow-2xl"> -->
-        <div class="flex aspect-[4/3] items-center justify-center rounded-2xl border-2 border-dashed border-white/40 bg-white/5 text-center text-brand-100">
-          <span>Original hero image<br><span class="text-sm opacity-75">assets/images/hero.jpg</span></span>
+
+        <figure class="relative" data-reveal>
+          <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-brand-500/50 to-accent-500/40 blur-xl"></div>
+          <div class="relative overflow-hidden rounded-3xl bg-black ring-1 ring-white/20">
+            <img src="assets/images/brain-scans.jpg" data-placeholder="Brain scan images" alt="A grid of MRI brain scans with highlighted areas of injury" class="aspect-[4/3] w-full object-cover">
+          </div>
+          <figcaption class="relative mt-3 text-center text-sm text-brand-200">Brain scan images</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- WHY IT MATTERS -->
+    <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <div class="max-w-2xl" data-reveal>
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Why it matters</p>
+        <h2 class="mt-2 font-display text-4xl font-bold text-brand-900">Why does knowledge on TBIs matter?</h2>
+        <p class="mt-4 text-lg text-slate-600">
+          <!-- TODO: your team's answer, in 2–3 sentences. Add a sourced statistic if you have one. -->
+          Knowing what a brain injury looks like changes what happens next: whether someone gets checked, how they recover, and whether they get the support they need.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
+        <a href="medical.html#symptoms" class="group relative overflow-hidden rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl" data-reveal>
+          <span class="font-display text-7xl font-extrabold text-brand-200 transition group-hover:text-brand-300">01</span>
+          <h3 class="mt-2 font-display text-2xl font-bold text-brand-900">Recognize</h3>
+          <p class="mt-2 text-slate-600">Headaches, confusion, light sensitivity. Learn the signs that something is wrong.</p>
+          <span class="mt-5 inline-block font-semibold text-brand-600 group-hover:underline">See the symptoms →</span>
+        </a>
+        <a href="medical.html#treatment" class="group relative overflow-hidden rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl md:translate-y-8" data-reveal>
+          <span class="font-display text-7xl font-extrabold text-brand-200 transition group-hover:text-brand-300">02</span>
+          <h3 class="mt-2 font-display text-2xl font-bold text-brand-900">Respond</h3>
+          <p class="mt-2 text-slate-600">Rest, screens off, a doctor's evaluation. Know what to do in the hours and days after.</p>
+          <span class="mt-5 inline-block font-semibold text-brand-600 group-hover:underline">What to do →</span>
+        </a>
+        <a href="research.html" class="group relative overflow-hidden rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl" data-reveal>
+          <span class="font-display text-7xl font-extrabold text-brand-200 transition group-hover:text-brand-300">03</span>
+          <h3 class="mt-2 font-display text-2xl font-bold text-brand-900">Understand</h3>
+          <p class="mt-2 text-slate-600">Research turns what we learn into better diagnosis, treatment, and protection.</p>
+          <span class="mt-5 inline-block font-semibold text-brand-600 group-hover:underline">Explore research →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- THEY IMPACT LIVES: quote carousel -->
+    <section class="relative overflow-hidden bg-brand-800 py-20 text-white">
+      <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(232,101,127,0.25),transparent_40%),radial-gradient(circle_at_80%_80%,rgba(106,76,192,0.5),transparent_45%)]"></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div data-reveal>
+            <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">In their words</p>
+            <h2 class="mt-2 font-display text-4xl font-bold sm:text-5xl">They impact lives</h2>
+          </div>
+          <div class="flex gap-2">
+            <button id="quote-prev" class="h-12 w-12 rounded-full ring-1 ring-white/30 transition hover:bg-white/10" aria-label="Previous quote">←</button>
+            <button id="quote-next" class="h-12 w-12 rounded-full ring-1 ring-white/30 transition hover:bg-white/10" aria-label="Next quote">→</button>
+          </div>
+        </div>
+
+        <!-- Copy a <figure> to add a quote. -->
+        <div id="quote-track" class="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 [scrollbar-width:none]">
+          <figure class="w-[85%] shrink-0 snap-start rounded-3xl bg-white p-8 text-slate-800 shadow-2xl sm:w-[26rem]">
+            <span class="font-display text-7xl leading-none text-accent-500">“</span>
+            <blockquote class="-mt-4 font-display text-xl leading-snug text-brand-900">I showed symptoms of being overly emotional along with headaches and pressure in my head.</blockquote>
+            <figcaption class="mt-6 text-sm text-slate-500">Hockey player · <a href="experiences.html#story-wall" class="font-semibold text-brand-600 underline">Shared on our story wall</a></figcaption>
+          </figure>
+          <figure class="w-[85%] shrink-0 snap-start rounded-3xl bg-white/10 p-8 ring-1 ring-white/20 sm:w-[26rem]">
+            <span class="font-display text-7xl leading-none text-accent-400">“</span>
+            <blockquote class="-mt-4 font-display text-xl leading-snug">Add an interview quote</blockquote>
+            <figcaption class="mt-6 text-sm text-brand-200">Name · <a href="#" class="underline">Link to source</a></figcaption>
+          </figure>
+          <figure class="w-[85%] shrink-0 snap-start rounded-3xl bg-white/10 p-8 ring-1 ring-white/20 sm:w-[26rem]">
+            <span class="font-display text-7xl leading-none text-accent-400">“</span>
+            <blockquote class="-mt-4 font-display text-xl leading-snug">Add an interview quote</blockquote>
+            <figcaption class="mt-6 text-sm text-brand-200">Name · <a href="#" class="underline">Link to source</a></figcaption>
+          </figure>
+          <figure class="w-[85%] shrink-0 snap-start rounded-3xl bg-white/10 p-8 ring-1 ring-white/20 sm:w-[26rem]">
+            <span class="font-display text-7xl leading-none text-accent-400">“</span>
+            <blockquote class="-mt-4 font-display text-xl leading-snug">Add an interview quote</blockquote>
+            <figcaption class="mt-6 text-sm text-brand-200">Name · <a href="#" class="underline">Link to source</a></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- QUICK FACTS -->
-    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-      <h2 class="font-display text-3xl font-bold text-slate-900">TBI in plain words</h2>
-      <p class="mt-3 max-w-3xl text-lg text-slate-600">
-        <!-- TODO: simple definition, cite your source on the Medical page -->
-        A traumatic brain injury happens when a bump, blow, jolt, or wound to the head disrupts how the brain normally works.
-      </p>
-      <div class="mt-10 grid gap-6 sm:grid-cols-3">
-        <!-- TODO: replace with sourced statistics (keep the source link!) -->
-        <div class="rounded-2xl bg-brand-50 p-6">
-          <p class="font-display text-4xl font-bold text-brand-700">[stat]</p>
-          <p class="mt-2 text-slate-700">Short explanation of what this number means.</p>
-          <a href="#" class="mt-3 inline-block text-sm text-brand-700 underline">Source</a>
+    <!-- QUIZ -->
+    <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <div class="grid items-center gap-10 lg:grid-cols-5">
+        <div class="lg:col-span-2" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">60-second check</p>
+          <h2 class="mt-2 font-display text-4xl font-bold text-brand-900">Test what you know</h2>
+          <p class="mt-4 text-lg text-slate-600">Three quick questions about concussions. No sign-up, and your score isn't saved.</p>
         </div>
-        <div class="rounded-2xl bg-brand-50 p-6">
-          <p class="font-display text-4xl font-bold text-brand-700">[stat]</p>
-          <p class="mt-2 text-slate-700">Short explanation of what this number means.</p>
-          <a href="#" class="mt-3 inline-block text-sm text-brand-700 underline">Source</a>
-        </div>
-        <div class="rounded-2xl bg-brand-50 p-6">
-          <p class="font-display text-4xl font-bold text-brand-700">[stat]</p>
-          <p class="mt-2 text-slate-700">Short explanation of what this number means.</p>
-          <a href="#" class="mt-3 inline-block text-sm text-brand-700 underline">Source</a>
-        </div>
+        <div id="quiz" class="rounded-3xl bg-gradient-to-br from-brand-800 to-brand-600 p-8 shadow-2xl shadow-brand-900/30 lg:col-span-3" data-reveal></div>
       </div>
     </section>
 
-    <!-- EXPLORE CARDS -->
-    <section class="bg-slate-50 py-16">
+    <!-- EXPLORE -->
+    <section class="bg-brand-50 py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="font-display text-3xl font-bold text-slate-900">Explore the site</h2>
-        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <a href="experiences.html" class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-            <p class="text-3xl">🎙️</p>
-            <h3 class="mt-3 font-display text-xl font-semibold text-slate-900 group-hover:text-brand-700">Experiences</h3>
-            <p class="mt-2 text-sm text-slate-600">Video interviews and stories from people living with TBI.</p>
+        <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Explore the center</h2>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <a href="medical.html" class="group rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-100 text-2xl">🧠</span>
+            <h3 class="mt-4 font-display text-xl font-bold text-brand-900 group-hover:text-brand-600">Medical Information</h3>
+            <p class="mt-2 text-sm text-slate-600">Diagnosis, symptoms, and treatment, from a physician assistant.</p>
           </a>
-          <a href="medical.html" class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-            <p class="text-3xl">🧠</p>
-            <h3 class="mt-3 font-display text-xl font-semibold text-slate-900 group-hover:text-brand-700">Medical Information</h3>
-            <p class="mt-2 text-sm text-slate-600">What happens in the brain, warning signs, and recovery.</p>
+          <a href="experiences.html" class="group rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-100 text-2xl">🎙️</span>
+            <h3 class="mt-4 font-display text-xl font-bold text-brand-900 group-hover:text-brand-600">First Hand Stories</h3>
+            <p class="mt-2 text-sm text-slate-600">People who've lived it, plus a wall to share your own story.</p>
           </a>
-          <a href="research.html" class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-            <p class="text-3xl">🔬</p>
-            <h3 class="mt-3 font-display text-xl font-semibold text-slate-900 group-hover:text-brand-700">Research</h3>
-            <p class="mt-2 text-sm text-slate-600">New studies, explained without the jargon.</p>
+          <a href="research.html" class="group rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-100 text-2xl">🔬</span>
+            <h3 class="mt-4 font-display text-xl font-bold text-brand-900 group-hover:text-brand-600">Research</h3>
+            <p class="mt-2 text-sm text-slate-600">How science moves from the lab to treatment, and why funding matters.</p>
           </a>
-          <a href="resources.html" class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
-            <p class="text-3xl">🤝</p>
-            <h3 class="mt-3 font-display text-xl font-semibold text-slate-900 group-hover:text-brand-700">Resources</h3>
-            <p class="mt-2 text-sm text-slate-600">Where to find help, support, and more information.</p>
+          <a href="resources.html" class="group rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:-translate-y-1 hover:shadow-lg" data-reveal>
+            <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-100 text-2xl">🤝</span>
+            <h3 class="mt-4 font-display text-xl font-bold text-brand-900 group-hover:text-brand-600">Resources</h3>
+            <p class="mt-2 text-sm text-slate-600">Diagnosis, treatment, and sports protocols, plus where to get help.</p>
           </a>
         </div>
       </div>
-    </section>
-
-    <!-- QUIZ (gamification + feedback). Questions are edited in assets/js/site.js -->
-    <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
-      <h2 class="font-display text-3xl font-bold text-slate-900">Test what you know</h2>
-      <p class="mt-2 text-slate-600">A quick quiz. No sign-up, no score saved.</p>
-      <div id="quiz" class="mt-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8"></div>
     </section>
   </main>
 

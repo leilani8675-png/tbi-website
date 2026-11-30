@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Medical Information | Beyond the Impact</title>
-  <meta name="description" content="What a traumatic brain injury is, warning signs, when to get help, and what recovery looks like, in plain language.">
+  <title>Medical Diagnosis and Treatment | TBI: A Center for Information</title>
+  <meta name="description" content="What a traumatic brain injury is, its signs and symptoms, and how it's treated, explained in plain language.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
 </head>
@@ -15,107 +15,177 @@
   <div id="site-header" data-active="medical"></div>
 
   <main id="main">
-    <section class="bg-brand-50">
-      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p class="text-sm font-semibold uppercase tracking-widest text-brand-700">Medical Information</p>
-        <h1 class="mt-2 font-display text-4xl font-bold text-slate-900 sm:text-5xl">What happens in a brain injury</h1>
-        <p class="mt-4 max-w-3xl text-lg text-slate-600">The science of TBI, explained without the medical jargon.</p>
+    <!-- PAGE HEADER -->
+    <section class="relative overflow-hidden bg-brand-900 text-white">
+      <div aria-hidden="true" class="absolute -right-24 -top-24 h-80 w-80 rounded-full bg-brand-500/40 blur-3xl"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-20 sm:px-6">
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Medical Information</p>
+        <h1 class="mt-3 max-w-3xl font-display text-5xl font-extrabold leading-tight sm:text-6xl">Medical Diagnosis and Treatment</h1>
+        <!-- Jump links -->
+        <nav class="mt-10 flex flex-wrap gap-2 text-sm font-semibold" aria-label="On this page">
+          <a href="#what" class="rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20 hover:bg-white/20">What is a TBI?</a>
+          <a href="#symptoms" class="rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20 hover:bg-white/20">Signs &amp; symptoms</a>
+          <a href="#treatment" class="rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20 hover:bg-white/20">Treatment</a>
+          <a href="#quiz" class="rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20 hover:bg-white/20">Symptoms quiz</a>
+          <a href="#prevention" class="rounded-full bg-white/10 px-4 py-2 ring-1 ring-white/20 hover:bg-white/20">Prevention</a>
+        </nav>
       </div>
     </section>
 
-    <div class="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-4">
-      <!-- ON THIS PAGE (sidebar) -->
-      <aside class="lg:col-span-1">
-        <nav class="sticky top-24 rounded-2xl border border-slate-200 p-5 text-sm" aria-label="On this page">
-          <p class="font-semibold text-slate-900">On this page</p>
-          <ul class="mt-3 space-y-2">
-            <li><a class="text-slate-600 hover:text-brand-700" href="#what">What is a TBI?</a></li>
-            <li><a class="text-slate-600 hover:text-brand-700" href="#types">Mild, moderate, severe</a></li>
-            <li><a class="text-slate-600 hover:text-brand-700" href="#signs">Signs &amp; symptoms</a></li>
-            <li><a class="text-slate-600 hover:text-brand-700" href="#help">When to get help</a></li>
-            <li><a class="text-slate-600 hover:text-brand-700" href="#recovery">Recovery</a></li>
-            <li><a class="text-slate-600 hover:text-brand-700" href="#sources">Sources</a></li>
-          </ul>
-        </nav>
-      </aside>
-
-      <article class="space-y-16 lg:col-span-3">
-        <section id="what" class="scroll-mt-24">
-          <h2 class="font-display text-3xl font-bold text-slate-900">What is a TBI?</h2>
-          <p class="mt-4 text-lg leading-relaxed text-slate-700">
-            <!-- TODO: plain-language explanation; try an everyday comparison -->
-            Explain what a TBI is using an everyday comparison your audience will recognize.
+    <!-- WHAT IS A TBI + INTERVIEW -->
+    <section id="what" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6">
+      <div class="grid items-center gap-12 lg:grid-cols-2">
+        <div data-reveal>
+          <h2 class="font-display text-4xl font-bold text-brand-900">What is a TBI?</h2>
+          <p class="mt-5 text-lg leading-relaxed text-slate-700">
+            An interview with physician assistant <strong class="text-brand-800">Alanna De Sibour</strong> highlights the medical side of concussions, including signs, symptoms, and treatments. As you watch, notice what she says and why it matters.
           </p>
-          <!-- INFOGRAPHIC PLACEHOLDER: replace with your original infographic
-               <img src="assets/images/brain-infographic.png" alt="Describe what the infographic shows" class="mt-8 w-full rounded-2xl"> -->
-          <div class="mt-8 flex aspect-[16/9] items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 text-slate-500">
-            Original infographic: what happens to the brain on impact
+          <a href="#quiz" class="mt-6 inline-flex items-center gap-2 rounded-full bg-accent-100 px-5 py-2 font-semibold text-accent-600 transition hover:bg-accent-300 hover:text-brand-900">
+            Then take the quiz to test your understanding ↓
+          </a>
+        </div>
+
+        <!-- INTERVIEW VIDEO
+             Upload the interview to YouTube (Unlisted is fine), click Share > Embed,
+             then replace this whole placeholder <div> with:
+             <div class="aspect-video overflow-hidden rounded-3xl shadow-2xl">
+               <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                 title="Interview with physician assistant Alanna De Sibour" allowfullscreen></iframe>
+             </div> -->
+        <div class="relative flex aspect-video items-center justify-center overflow-hidden rounded-3xl bg-gradient-to-br from-brand-800 to-brand-600 shadow-2xl" data-reveal>
+          <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(232,101,127,0.35),transparent_50%)]"></div>
+          <div class="relative text-center text-white">
+            <span class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
+              <svg class="ml-1 h-8 w-8" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <p class="mt-4 font-display text-xl font-bold">Interview: Alanna De Sibour, PA</p>
+            <p class="text-sm text-brand-200">Video coming soon</p>
           </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <section id="types" class="scroll-mt-24">
-          <h2 class="font-display text-3xl font-bold text-slate-900">Mild, moderate, severe</h2>
-          <p class="mt-4 text-slate-700">TODO: one sentence on how doctors classify TBI.</p>
-          <div class="mt-6 grid gap-4 sm:grid-cols-3">
-            <div class="rounded-2xl border-t-4 border-brand-200 bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Mild (concussion)</h3>
-              <p class="mt-2 text-sm text-slate-600">TODO: plain-language description.</p>
-            </div>
-            <div class="rounded-2xl border-t-4 border-brand-500 bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Moderate</h3>
-              <p class="mt-2 text-sm text-slate-600">TODO: plain-language description.</p>
-            </div>
-            <div class="rounded-2xl border-t-4 border-brand-900 bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Severe</h3>
-              <p class="mt-2 text-sm text-slate-600">TODO: plain-language description.</p>
-            </div>
+    <!-- SIGNS & SYMPTOMS: interactive word cloud -->
+    <section id="symptoms" class="scroll-mt-24 bg-brand-50 py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-2xl" data-reveal>
+          <h2 class="font-display text-4xl font-bold text-brand-900">What are the signs and symptoms of a TBI?</h2>
+          <p class="mt-4 text-lg text-slate-600">The bigger the word, the more often it comes up. Tap a category to see how symptoms affect different parts of life.</p>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter symptoms">
+          <button data-filter="all" aria-pressed="true" class="rounded-full bg-brand-700 px-5 py-2 text-sm font-semibold text-white shadow-sm ring-1 ring-brand-200 transition">All symptoms</button>
+          <button data-filter="body" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Body</button>
+          <button data-filter="thinking" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Thinking &amp; memory</button>
+          <button data-filter="mood" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Mood &amp; emotions</button>
+        </div>
+
+        <!-- Each word: data-group = body | thinking | mood. Change text size to change emphasis. -->
+        <div id="symptom-cloud" class="mt-8 flex min-h-[22rem] flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-3xl bg-white px-6 py-12 text-center font-semibold shadow-xl shadow-brand-900/5 ring-1 ring-brand-100" data-reveal>
+          <span data-group="body" class="text-xl text-brand-700 transition duration-300">pressure</span>
+          <span data-group="thinking" class="text-5xl text-brand-800 transition duration-300 sm:text-6xl">confusion</span>
+          <span data-group="mood" class="text-2xl text-brand-500 transition duration-300">more emotional</span>
+          <span data-group="body" class="text-xl text-accent-600 transition duration-300">vomiting</span>
+          <span data-group="body" class="text-6xl font-bold text-brand-500 transition duration-300 sm:text-8xl">headaches</span>
+          <span data-group="body" class="text-2xl text-accent-600 transition duration-300">fatigue</span>
+          <span data-group="body" class="text-2xl text-brand-500 transition duration-300">dizziness</span>
+          <span data-group="body" class="text-5xl font-bold text-accent-500 transition duration-300 sm:text-7xl">light sensitivity</span>
+          <span data-group="body" class="text-2xl text-accent-600 transition duration-300">nausea</span>
+          <span data-group="thinking" class="text-2xl text-brand-600 transition duration-300">forgetfulness</span>
+          <span data-group="mood" class="text-2xl text-accent-600 transition duration-300">irritability</span>
+          <span data-group="body" class="text-2xl text-brand-500 transition duration-300">blurred vision</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TREATMENT -->
+    <section id="treatment" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6">
+      <div class="max-w-2xl" data-reveal>
+        <h2 class="font-display text-4xl font-bold text-brand-900">Treatments for a TBI</h2>
+        <p class="mt-4 text-lg text-slate-600">For a mild TBI, recovery starts with giving the brain a break. Use this checklist to keep track.</p>
+      </div>
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-5">
+        <!-- Checklist -->
+        <div id="recovery-checklist" class="rounded-3xl bg-white p-8 shadow-xl shadow-brand-900/5 ring-1 ring-brand-100 lg:col-span-3" data-reveal>
+          <div class="flex items-center justify-between">
+            <p class="font-display text-2xl font-bold text-brand-900">Recovery checklist</p>
+            <p class="text-sm font-semibold text-brand-600"><span id="recovery-count">0 of 8</span> done</p>
           </div>
-        </section>
-
-        <section id="signs" class="scroll-mt-24">
-          <h2 class="font-display text-3xl font-bold text-slate-900">Signs &amp; symptoms</h2>
-          <div class="mt-6 grid gap-4 sm:grid-cols-2">
-            <div class="rounded-2xl bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Physical</h3>
-              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600"><li>TODO</li><li>TODO</li></ul>
-            </div>
-            <div class="rounded-2xl bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Thinking &amp; memory</h3>
-              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600"><li>TODO</li><li>TODO</li></ul>
-            </div>
-            <div class="rounded-2xl bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Mood &amp; emotions</h3>
-              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600"><li>TODO</li><li>TODO</li></ul>
-            </div>
-            <div class="rounded-2xl bg-slate-50 p-5">
-              <h3 class="font-semibold text-slate-900">Sleep</h3>
-              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-slate-600"><li>TODO</li><li>TODO</li></ul>
-            </div>
+          <div class="mt-4 h-2 overflow-hidden rounded-full bg-brand-100">
+            <div id="recovery-progress" class="h-full w-0 rounded-full bg-gradient-to-r from-brand-500 to-accent-500 transition-all duration-500"></div>
           </div>
-        </section>
+          <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span><strong>Rest</strong></span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span><strong>Stay off of screens</strong></span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>No strenuous activity</span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>Drink water</span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>Avoid drugs and alcohol</span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>Monitor symptoms</span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>Get a doctor's evaluation</span></label></li>
+            <li><label class="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-50 p-4 transition hover:bg-brand-100 has-[:checked]:bg-brand-100"><input type="checkbox" class="h-5 w-5 accent-brand-600"> <span>Go back to the doctor if it gets worse</span></label></li>
+          </ul>
+        </div>
 
-        <section id="help" class="scroll-mt-24">
-          <div class="rounded-2xl border-2 border-red-300 bg-red-50 p-6">
-            <h2 class="font-display text-2xl font-bold text-red-800">When to get emergency help</h2>
-            <p class="mt-2 text-red-900">TODO: list the danger signs from a trusted source (e.g. CDC) and cite it below.</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-red-900"><li>TODO</li><li>TODO</li><li>TODO</li></ul>
-            <p class="mt-4 font-semibold text-red-900">If you see these signs, call 911 or go to the emergency room right away.</p>
+        <!-- Warning -->
+        <div class="flex flex-col justify-between rounded-3xl bg-gradient-to-br from-accent-500 to-accent-600 p-8 text-white shadow-xl shadow-accent-500/20 lg:col-span-2" data-reveal>
+          <div>
+            <span class="text-4xl">⚠️</span>
+            <p class="mt-4 font-display text-2xl font-bold">Getting worse instead of better?</p>
+            <p class="mt-3 text-white/90">Go back to the doctor. If symptoms are severe or getting worse quickly, call 911 or go to the emergency room.</p>
+            <!-- TODO: list specific danger signs from a trusted source (e.g. CDC) and cite it below -->
           </div>
-        </section>
+          <a href="resources.html" class="mt-8 inline-block self-start rounded-full bg-white px-5 py-2 font-semibold text-accent-600 hover:bg-accent-100">Find medical resources →</a>
+        </div>
+      </div>
+    </section>
 
-        <section id="recovery" class="scroll-mt-24">
-          <h2 class="font-display text-3xl font-bold text-slate-900">Recovery</h2>
-          <p class="mt-4 text-lg leading-relaxed text-slate-700">TODO: what recovery can look like, and that it differs from person to person.</p>
-        </section>
+    <!-- QUIZ (Google Form) -->
+    <section id="quiz" class="scroll-mt-24 bg-brand-900 py-20 text-white">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="text-center" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Quiz</p>
+          <h2 class="mt-2 font-display text-4xl font-bold">Identification of Symptoms Quiz</h2>
+          <p class="mt-3 text-brand-200">Take this quiz to test your understanding.</p>
+        </div>
+        <div class="mt-10 overflow-hidden rounded-3xl bg-white shadow-2xl" data-reveal>
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeho4-BgRuZ6v3VvR2MsuwtMU8Ps1ssTxPfRuiztx2TbjveCw/viewform?embedded=true"
+            title="Identification of Symptoms Quiz" class="h-[42rem] w-full" loading="lazy">Loading…</iframe>
+        </div>
+        <p class="mt-4 text-center text-sm text-brand-200">
+          Trouble seeing the quiz? <a class="font-semibold text-accent-300 underline" href="https://docs.google.com/forms/d/e/1FAIpQLSeho4-BgRuZ6v3VvR2MsuwtMU8Ps1ssTxPfRuiztx2TbjveCw/viewform" target="_blank" rel="noopener">Open it in a new tab</a>
+        </p>
+      </div>
+    </section>
 
-        <section id="sources" class="scroll-mt-24 border-t border-slate-200 pt-8">
-          <h2 class="font-display text-2xl font-bold text-slate-900">Sources</h2>
-          <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm text-slate-600">
-            <li>Author, A. (Year). <em>Title of page or article</em>. Publisher. <a class="text-brand-700 underline" href="#">Link</a></li>
-          </ol>
-        </section>
-      </article>
-    </div>
+    <!-- PREVENTION -->
+    <section id="prevention" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6">
+      <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Prevention</h2>
+      <p class="mt-4 max-w-2xl text-lg text-slate-600" data-reveal>TODO: one sentence introducing how people can lower their risk.</p>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <!-- TODO: fill in each card with a prevention tip from a trusted source -->
+        <div class="rounded-3xl border-2 border-dashed border-brand-200 p-7" data-reveal>
+          <span class="text-3xl">🪖</span>
+          <p class="mt-3 font-display text-xl font-bold text-brand-900">Tip title</p>
+          <p class="mt-2 text-slate-600">One or two plain-language sentences.</p>
+        </div>
+        <div class="rounded-3xl border-2 border-dashed border-brand-200 p-7" data-reveal>
+          <span class="text-3xl">🚗</span>
+          <p class="mt-3 font-display text-xl font-bold text-brand-900">Tip title</p>
+          <p class="mt-2 text-slate-600">One or two plain-language sentences.</p>
+        </div>
+        <div class="rounded-3xl border-2 border-dashed border-brand-200 p-7" data-reveal>
+          <span class="text-3xl">🏠</span>
+          <p class="mt-3 font-display text-xl font-bold text-brand-900">Tip title</p>
+          <p class="mt-2 text-slate-600">One or two plain-language sentences.</p>
+        </div>
+      </div>
+
+      <div class="mt-14 flex flex-wrap items-center justify-between gap-4 rounded-3xl bg-brand-50 p-8" data-reveal>
+        <p class="font-display text-2xl font-bold text-brand-900">Want more information?</p>
+        <a href="resources.html" class="rounded-full bg-brand-700 px-6 py-3 font-semibold text-white hover:bg-brand-800">See all resources →</a>
+      </div>
+    </section>
   </main>
 
   <div id="site-footer"></div>

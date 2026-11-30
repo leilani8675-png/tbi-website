@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resources | Beyond the Impact</title>
-  <meta name="description" content="Trusted organizations, support groups, and information for people affected by traumatic brain injury.">
+  <title>Resources | TBI: A Center for Information</title>
+  <meta name="description" content="Trusted resources on traumatic brain injury diagnosis, treatment, and sports protocols.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
 </head>
@@ -15,71 +15,85 @@
   <div id="site-header" data-active="resources"></div>
 
   <main id="main">
-    <section class="bg-brand-50">
-      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p class="text-sm font-semibold uppercase tracking-widest text-brand-700">Resources</p>
-        <h1 class="mt-2 font-display text-4xl font-bold text-slate-900 sm:text-5xl">Where to find help</h1>
-        <p class="mt-4 max-w-3xl text-lg text-slate-600">Trusted organizations for patients, families, and anyone who wants to learn more.</p>
+    <!-- PAGE HEADER -->
+    <section class="relative overflow-hidden bg-brand-900 text-white">
+      <div aria-hidden="true" class="absolute -left-20 -top-20 h-80 w-80 rounded-full bg-brand-500/40 blur-3xl"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-20 sm:px-6">
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Resources</p>
+        <h1 class="mt-3 font-display text-5xl font-extrabold sm:text-6xl">Where to find help</h1>
+        <p class="mt-6 max-w-2xl text-lg text-brand-100">Trusted information for patients, families, coaches, and anyone who wants to learn more.</p>
       </div>
     </section>
 
-    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-      <div class="rounded-2xl border-2 border-red-300 bg-red-50 p-6">
-        <p class="font-semibold text-red-900">In an emergency, call 911.</p>
-        <p class="mt-1 text-red-900">See the <a class="underline" href="medical.html#help">danger signs</a> on our Medical Information page.</p>
+    <!-- EMERGENCY BANNER -->
+    <div class="mx-auto -mt-8 max-w-6xl px-4 sm:px-6">
+      <div class="relative flex flex-wrap items-center gap-4 rounded-2xl bg-accent-500 p-5 text-white shadow-xl shadow-accent-500/30">
+        <span class="text-3xl">🚑</span>
+        <p class="flex-1 font-semibold">In an emergency, call 911. If symptoms are getting worse, see a doctor right away.</p>
+        <a href="medical.html#treatment" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-accent-600 hover:bg-accent-100">What to watch for</a>
       </div>
+    </div>
 
-      <!-- RESOURCE GROUPS: copy an <a> card to add a link. Check every link before submitting. -->
-      <div class="mt-12 grid gap-12">
-        <div>
-          <h2 class="font-display text-2xl font-bold text-slate-900">Learn more</h2>
-          <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <a href="https://www.cdc.gov/traumatic-brain-injury/" target="_blank" rel="noopener" class="group rounded-2xl border border-slate-200 p-5 transition hover:border-brand-500 hover:shadow-md">
-              <h3 class="font-semibold text-slate-900 group-hover:text-brand-700">CDC: Traumatic Brain Injury ↗</h3>
-              <p class="mt-1 text-sm text-slate-600">TODO: one-line description of what visitors will find.</p>
-            </a>
-            <a href="#" target="_blank" rel="noopener" class="group rounded-2xl border border-slate-200 p-5 transition hover:border-brand-500 hover:shadow-md">
-              <h3 class="font-semibold text-slate-900 group-hover:text-brand-700">Organization name ↗</h3>
-              <p class="mt-1 text-sm text-slate-600">One-line description.</p>
-            </a>
-          </div>
+    <!-- MEDICAL RESOURCES: three categories from the draft -->
+    <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Medical resources</h2>
+      <!-- Add links inside each card's <ul>. Check every link before submitting. -->
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <div class="group flex flex-col rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl" data-reveal>
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-3xl shadow-sm">🩺</span>
+          <h3 class="mt-5 font-display text-2xl font-bold text-brand-900">Diagnosis information</h3>
+          <p class="mt-2 text-slate-600">How doctors check for a brain injury.</p>
+          <ul class="mt-6 space-y-3 text-sm font-semibold">
+            <li><a href="https://www.cdc.gov/traumatic-brain-injury/" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">CDC: Traumatic Brain Injury <span>↗</span></a></li>
+            <li><a href="#" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">Add a link <span>↗</span></a></li>
+          </ul>
         </div>
 
-        <div>
-          <h2 class="font-display text-2xl font-bold text-slate-900">Support for patients &amp; families</h2>
-          <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <a href="https://www.biausa.org/" target="_blank" rel="noopener" class="group rounded-2xl border border-slate-200 p-5 transition hover:border-brand-500 hover:shadow-md">
-              <h3 class="font-semibold text-slate-900 group-hover:text-brand-700">Brain Injury Association of America ↗</h3>
-              <p class="mt-1 text-sm text-slate-600">TODO: one-line description of what visitors will find.</p>
-            </a>
-            <a href="#" target="_blank" rel="noopener" class="group rounded-2xl border border-slate-200 p-5 transition hover:border-brand-500 hover:shadow-md">
-              <h3 class="font-semibold text-slate-900 group-hover:text-brand-700">Local support group ↗</h3>
-              <p class="mt-1 text-sm text-slate-600">One-line description.</p>
-            </a>
-          </div>
+        <div class="group flex flex-col rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl" data-reveal>
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-3xl shadow-sm">💊</span>
+          <h3 class="mt-5 font-display text-2xl font-bold text-brand-900">Treatment protocol</h3>
+          <p class="mt-2 text-slate-600">What recovery and treatment involve.</p>
+          <ul class="mt-6 space-y-3 text-sm font-semibold">
+            <li><a href="https://www.biausa.org/" target="_blank" rel="noopener" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">Brain Injury Association of America <span>↗</span></a></li>
+            <li><a href="#" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">Add a link <span>↗</span></a></li>
+          </ul>
         </div>
 
-        <div>
-          <h2 class="font-display text-2xl font-bold text-slate-900">For athletes, coaches &amp; parents</h2>
-          <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <a href="#" target="_blank" rel="noopener" class="group rounded-2xl border border-slate-200 p-5 transition hover:border-brand-500 hover:shadow-md">
-              <h3 class="font-semibold text-slate-900 group-hover:text-brand-700">Organization name ↗</h3>
-              <p class="mt-1 text-sm text-slate-600">One-line description.</p>
-            </a>
-          </div>
+        <div class="group flex flex-col rounded-3xl bg-brand-50 p-8 transition hover:-translate-y-1 hover:shadow-xl" data-reveal>
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-3xl shadow-sm">🏈</span>
+          <h3 class="mt-5 font-display text-2xl font-bold text-brand-900">Sports protocols</h3>
+          <p class="mt-2 text-slate-600">Return-to-play rules for athletes, coaches, and parents.</p>
+          <ul class="mt-6 space-y-3 text-sm font-semibold">
+            <li><a href="#" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">Add a link <span>↗</span></a></li>
+            <li><a href="#" class="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-brand-700 shadow-sm hover:bg-brand-100">Add a link <span>↗</span></a></li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- FEEDBACK SURVEY (required public interaction) -->
-    <section class="bg-slate-50 py-16">
-      <div class="mx-auto max-w-3xl px-4 text-center sm:px-6">
-        <h2 class="font-display text-3xl font-bold text-slate-900">Did this site help you?</h2>
-        <p class="mt-3 text-slate-600">Take our 2-minute survey. Your answers help us improve.</p>
-        <!-- Paste your Google Form embed <iframe> here, replacing the placeholder div. -->
-        <div class="mt-8 flex h-64 items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-white text-slate-500">
-          Embedded feedback survey goes here
-        </div>
+    <!-- KEEP EXPLORING -->
+    <section class="bg-brand-900 py-20 text-white">
+      <div class="mx-auto grid max-w-6xl gap-6 px-4 sm:px-6 md:grid-cols-2">
+        <a href="experiences.html#story-wall" class="group rounded-3xl bg-white/5 p-8 ring-1 ring-white/15 transition hover:bg-white/10" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Share</p>
+          <p class="mt-2 font-display text-3xl font-bold">Add your story to the wall →</p>
+          <p class="mt-2 text-brand-200">Your experience could help someone else.</p>
+        </a>
+        <a href="medical.html#quiz" class="group rounded-3xl bg-white/5 p-8 ring-1 ring-white/15 transition hover:bg-white/10" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Test yourself</p>
+          <p class="mt-2 font-display text-3xl font-bold">Take the symptoms quiz →</p>
+          <p class="mt-2 text-brand-200">See how well you can spot the signs.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEEDBACK SURVEY -->
+    <section class="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
+      <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Did this site help you?</h2>
+      <p class="mt-3 text-slate-600">Take our 2-minute survey. Your answers help us improve.</p>
+      <!-- Paste your Google Form embed <iframe> here, replacing the placeholder div. -->
+      <div class="mt-8 flex h-64 items-center justify-center rounded-3xl border-2 border-dashed border-brand-200 bg-brand-50 text-brand-700">
+        Embedded feedback survey goes here
       </div>
     </section>
   </main>

@@ -31,6 +31,19 @@ tbi-website/
 └── README.md
 ```
 
+## Adding images
+
+Pages already point to these image files. Until a file exists, a dashed placeholder box shows in its place.
+Upload a file with the exact name into `assets/images/` and the image appears automatically:
+
+| File | Where it shows |
+|---|---|
+| `assets/images/brain-scans.jpg` | Home page hero ("Brain scan images") |
+| `assets/images/story-football.jpg` | First Hand Stories: "Don't take me off the field" |
+| `assets/images/story-2.jpg` | First Hand Stories: second story |
+
+To upload, go to https://github.com/leilani8675-png/tbi-website/upload/main/assets/images, drag the image in (renamed to match the table), and click **Commit changes**.
+
 ## See the site on your computer
 
 Double-click `index.html` to open it in your browser. You need an internet connection, because Tailwind and the fonts load from the web.

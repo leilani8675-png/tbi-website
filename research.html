@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research | Beyond the Impact</title>
-  <meta name="description" content="Recent traumatic brain injury research, summarized in plain language with links to the original studies.">
+  <title>Research | TBI: A Center for Information</title>
+  <meta name="description" content="Why basic research on traumatic brain injury matters, how it becomes treatment, and what you can do to support it.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="assets/js/tailwind-config.js"></script>
 </head>
@@ -15,68 +15,153 @@
   <div id="site-header" data-active="research"></div>
 
   <main id="main">
-    <section class="bg-brand-50">
-      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p class="text-sm font-semibold uppercase tracking-widest text-brand-700">Research</p>
-        <h1 class="mt-2 font-display text-4xl font-bold text-slate-900 sm:text-5xl">What scientists are learning</h1>
-        <p class="mt-4 max-w-3xl text-lg text-slate-600">Real studies, translated into everyday language, with links to the originals.</p>
+    <!-- PAGE HEADER -->
+    <section class="relative overflow-hidden bg-brand-900 text-white">
+      <div aria-hidden="true" class="absolute -right-32 top-0 h-96 w-96 rounded-full bg-brand-500/40 blur-3xl"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-20 sm:px-6">
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Research</p>
+        <h1 class="mt-3 max-w-3xl font-display text-5xl font-extrabold leading-tight sm:text-6xl">Why does basic research matter?</h1>
+        <p class="mt-6 max-w-2xl text-xl text-brand-100">Knowledge informs response and enables the development of treatments.</p>
       </div>
     </section>
 
-    <div class="mx-auto grid max-w-6xl gap-12 px-4 py-16 sm:px-6 lg:grid-cols-3">
-      <!-- STUDY CARDS: copy one <article> per study -->
-      <div class="space-y-6 lg:col-span-2">
-        <article class="rounded-2xl border border-slate-200 p-6 shadow-sm">
-          <div class="flex flex-wrap gap-2 text-xs font-medium">
-            <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic tag</span>
-            <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">Year</span>
-          </div>
-          <h2 class="mt-3 font-display text-2xl font-semibold text-slate-900">Plain-language headline for the finding</h2>
-          <dl class="mt-4 space-y-3 text-slate-700">
-            <div><dt class="font-semibold text-slate-900">The question</dt><dd>What did the researchers want to find out?</dd></div>
-            <div><dt class="font-semibold text-slate-900">What they did</dt><dd>Who was studied and how, in one or two sentences.</dd></div>
-            <div><dt class="font-semibold text-slate-900">What they found</dt><dd>The main result, without jargon.</dd></div>
-            <div><dt class="font-semibold text-slate-900">Why it matters</dt><dd>What this could mean for patients and families.</dd></div>
-          </dl>
-          <p class="mt-5 border-t border-slate-200 pt-4 text-sm text-slate-500">
-            Authors (Year). <em>Original paper title</em>. Journal name. <a href="#" class="text-brand-700 underline">Read the study</a>
-          </p>
-        </article>
-
-        <article class="rounded-2xl border border-slate-200 p-6 shadow-sm">
-          <div class="flex flex-wrap gap-2 text-xs font-medium">
-            <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic tag</span>
-            <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">Year</span>
-          </div>
-          <h2 class="mt-3 font-display text-2xl font-semibold text-slate-900">Plain-language headline for the finding</h2>
-          <dl class="mt-4 space-y-3 text-slate-700">
-            <div><dt class="font-semibold text-slate-900">The question</dt><dd>…</dd></div>
-            <div><dt class="font-semibold text-slate-900">What they did</dt><dd>…</dd></div>
-            <div><dt class="font-semibold text-slate-900">What they found</dt><dd>…</dd></div>
-            <div><dt class="font-semibold text-slate-900">Why it matters</dt><dd>…</dd></div>
-          </dl>
-          <p class="mt-5 border-t border-slate-200 pt-4 text-sm text-slate-500">
-            Authors (Year). <em>Original paper title</em>. Journal name. <a href="#" class="text-brand-700 underline">Read the study</a>
-          </p>
-        </article>
+    <!-- FROM LAB TO TREATMENT: pipeline (recreated from the team's infographic) -->
+    <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <div class="max-w-2xl" data-reveal>
+        <h2 class="font-display text-4xl font-bold text-brand-900">From the lab to the clinic</h2>
+        <p class="mt-4 text-lg text-slate-600">Every treatment starts as a question in a lab. Here's the path a new treatment takes before it reaches patients.</p>
       </div>
 
-      <!-- SIDEBAR -->
-      <aside class="space-y-6">
-        <div class="rounded-2xl bg-accent-100 p-6">
-          <h2 class="font-display text-xl font-semibold text-slate-900">How to read a study</h2>
-          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
-            <li>TODO: tip about sample size</li>
-            <li>TODO: tip about correlation vs. causation</li>
-            <li>TODO: tip about peer review</li>
-          </ul>
+      <ol class="relative mt-14 grid gap-6 md:grid-cols-3 lg:grid-cols-6">
+        <!-- connecting line (desktop) -->
+        <div aria-hidden="true" class="absolute left-0 right-0 top-7 hidden h-1 rounded-full bg-gradient-to-r from-brand-300 via-brand-500 to-accent-500 lg:block"></div>
+
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-brand-300 text-2xl shadow-lg ring-4 ring-white">🔬</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-brand-500">Discovery</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Lab research</p>
+          <p class="mt-1 text-sm text-slate-600">Identify targets, then test in cells and animals.</p>
+        </li>
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-brand-500 text-2xl shadow-lg ring-4 ring-white">🧪</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-brand-500">Phase I</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Is it safe?</p>
+          <p class="mt-1 text-sm text-slate-600">Safety and dosage, tested in a small group of volunteers.</p>
+        </li>
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 text-2xl shadow-lg ring-4 ring-white">👥</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-brand-500">Phase II</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Does it work?</p>
+          <p class="mt-1 text-sm text-slate-600">Effectiveness and side effects in a medium-sized group of patients.</p>
+        </li>
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-brand-700 text-2xl shadow-lg ring-4 ring-white">⚖️</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-brand-500">Phase III</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Is it better?</p>
+          <p class="mt-1 text-sm text-slate-600">Confirmed and compared in large, diverse patient groups.</p>
+        </li>
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-accent-500 text-2xl shadow-lg ring-4 ring-white">📋</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-accent-600">Approval</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Regulators review</p>
+          <p class="mt-1 text-sm text-slate-600">Agencies like the FDA evaluate the trial data for safety and effectiveness.</p>
+        </li>
+        <li class="relative" data-reveal>
+          <span class="relative z-10 flex h-14 w-14 items-center justify-center rounded-full bg-accent-600 text-2xl shadow-lg ring-4 ring-white">📈</span>
+          <p class="mt-4 text-xs font-bold uppercase tracking-wider text-accent-600">Monitoring</p>
+          <p class="mt-1 font-display text-lg font-bold text-brand-900">Watching long-term</p>
+          <p class="mt-1 text-sm text-slate-600">After launch, researchers keep tracking long-term effects.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CURRENT PAPERS + BREAKDOWN VIDEO -->
+    <section class="bg-brand-50 py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Current research, explained</h2>
+        <div class="mt-10 grid gap-8 lg:grid-cols-5">
+          <!-- Paper cards: copy one <article> per paper -->
+          <div class="space-y-5 lg:col-span-3">
+            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+              <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic</span>
+                <span class="rounded-full bg-accent-100 px-3 py-1 text-accent-600">Year</span>
+              </div>
+              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Plain-language headline for the finding</h3>
+              <p class="mt-2 text-slate-600">What they studied, what they found, and why it matters, in two or three sentences.</p>
+              <a href="#" class="mt-4 inline-block font-semibold text-brand-600 underline">Read the paper ↗</a>
+            </article>
+            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+              <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic</span>
+                <span class="rounded-full bg-accent-100 px-3 py-1 text-accent-600">Year</span>
+              </div>
+              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Plain-language headline for the finding</h3>
+              <p class="mt-2 text-slate-600">What they studied, what they found, and why it matters, in two or three sentences.</p>
+              <a href="#" class="mt-4 inline-block font-semibold text-brand-600 underline">Read the paper ↗</a>
+            </article>
+          </div>
+          <!-- Paper breakdown video: replace this box with a YouTube <iframe> -->
+          <div class="lg:col-span-2" data-reveal>
+            <div class="sticky top-24 flex aspect-[4/5] flex-col items-center justify-center rounded-3xl bg-gradient-to-br from-brand-800 to-brand-600 p-8 text-center text-white shadow-xl">
+              <span class="flex h-16 w-16 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
+                <svg class="ml-1 h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <p class="mt-4 font-display text-xl font-bold">Paper breakdown video</p>
+              <p class="mt-1 text-sm text-brand-200">Coming soon</p>
+            </div>
+          </div>
         </div>
-        <!-- MEME / INFOGRAPHIC PLACEHOLDER -->
-        <div class="flex aspect-square items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 p-6 text-center text-slate-500">
-          Original meme or infographic about research
+      </div>
+    </section>
+
+    <!-- BIG QUESTIONS -->
+    <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <div class="space-y-6">
+        <article class="grid gap-6 rounded-3xl p-8 ring-1 ring-brand-100 md:grid-cols-[auto,1fr]" data-reveal>
+          <span class="font-display text-6xl font-extrabold text-brand-200">01</span>
+          <div>
+            <h2 class="font-display text-3xl font-bold text-brand-900">How has this knowledge shaped medical and legal practices around TBIs?</h2>
+            <p class="mt-3 text-slate-600">TODO: examples such as return-to-play rules in sports, or concussion laws for youth athletes. Cite your sources.</p>
+          </div>
+        </article>
+
+        <article class="grid gap-6 rounded-3xl bg-brand-50 p-8 md:grid-cols-[auto,1fr]" data-reveal>
+          <span class="font-display text-6xl font-extrabold text-brand-300">02</span>
+          <div>
+            <h2 class="font-display text-3xl font-bold text-brand-900">What do researchers think?</h2>
+            <p class="mt-3 text-slate-600">TODO: introduce the researcher you interviewed.</p>
+            <!-- Researcher interview: replace with a YouTube <iframe> -->
+            <div class="mt-6 flex aspect-video items-center justify-center rounded-2xl border-2 border-dashed border-brand-300 bg-white text-brand-700">
+              Researcher interview video
+            </div>
+          </div>
+        </article>
+
+        <article class="grid gap-6 rounded-3xl p-8 ring-1 ring-brand-100 md:grid-cols-[auto,1fr]" data-reveal>
+          <span class="font-display text-6xl font-extrabold text-brand-200">03</span>
+          <div>
+            <h2 class="font-display text-3xl font-bold text-brand-900">What more do we need to do?</h2>
+            <p class="mt-3 text-slate-600">TODO: the limits of current research and where it's heading next.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="px-4 pb-20 sm:px-6">
+      <div class="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-800 via-brand-700 to-accent-600 p-10 text-white shadow-2xl sm:p-14" data-reveal>
+        <div aria-hidden="true" class="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-white/10 blur-2xl"></div>
+        <p class="relative text-sm font-bold uppercase tracking-[0.2em] text-accent-100">04 · What can you do?</p>
+        <h2 class="relative mt-3 max-w-2xl font-display text-4xl font-bold sm:text-5xl">Protect the science that protects brains.</h2>
+        <p class="relative mt-4 max-w-2xl text-lg text-white/90">Research needs funding. Find out how to support the scientists working on brain injury.</p>
+        <!-- TODO: add links to researchers and petitions for science funding -->
+        <div class="relative mt-8 flex flex-wrap gap-3">
+          <a href="#" class="rounded-full bg-white px-6 py-3 font-semibold text-brand-800 hover:bg-brand-50">Sign the petition ↗</a>
+          <a href="#" class="rounded-full px-6 py-3 font-semibold ring-1 ring-white/50 hover:bg-white/10">Meet the researchers ↗</a>
         </div>
-      </aside>
-    </div>
+      </div>
+    </section>
   </main>
 
   <div id="site-footer"></div>
