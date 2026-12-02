@@ -1,4 +1,4 @@
-# TBI: A Center for Information
+# The Truth Behind the Injury (TBI)
 
 A plain-language website about Traumatic Brain Injury (TBI) for a team science-communication project.
 Live site: https://leilani8675-png.github.io/tbi-website/
@@ -62,7 +62,7 @@ After editing a file, save it and refresh the browser.
 
 To update the site, upload the changed files again the same way. It goes live within a minute or two.
 
-**If you change `site.js` or `tailwind-config.js`:** browsers may keep showing the old copy. In every `.html` file, bump the number at the end of `site.js?v=4` and `tailwind-config.js?v=4` (to `v=5`, and so on) so visitors get the new version.
+**If you change `site.js` or `tailwind-config.js`:** browsers may keep showing the old copy. In every `.html` file, bump the number at the end of `site.js?v=5` and `tailwind-config.js?v=5` (to `v=6`, and so on) so visitors get the new version.
 
 **Avoid Tailwind gradient classes** like `bg-gradient-to-r from-... to-...`. Use `bg-[linear-gradient(90deg,#6a4cc0,#e8657f)]` instead (the existing pages show how). Some browser setups render the class version as transparent.
 
