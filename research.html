@@ -75,42 +75,149 @@
       </ol>
     </section>
 
-    <!-- CURRENT PAPERS + BREAKDOWN VIDEO -->
-    <section class="bg-brand-50 py-20">
+    <!-- CURRENT RESEARCH: paper cards with links -->
+    <section id="papers" class="scroll-mt-24 bg-brand-50 py-20">
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
-        <h2 class="font-display text-4xl font-bold text-brand-900" data-reveal>Current research, explained</h2>
-        <div class="mt-10 grid gap-8 lg:grid-cols-5">
-          <!-- Paper cards: copy one <article> per paper -->
-          <div class="space-y-5 lg:col-span-3">
-            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+        <div class="max-w-3xl" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Current research, explained</p>
+          <h2 class="mt-2 font-display text-4xl font-bold text-brand-900">How recovery advice changed</h2>
+          <p class="mt-4 text-lg text-slate-600">
+            For years, people with a concussion were told to rest in a dark room until they felt better. Three clinical trials changed that advice. Click any study to read it yourself.
+          </p>
+        </div>
+
+        <!-- TIMELINE OF THREE TRIALS
+             To add a study, copy one <article> block. Link buttons: "Read free" goes to a free full-text copy;
+             "DOI" is the permanent link to the official journal version (some journals charge for access). -->
+        <ol class="relative mt-12 space-y-8 border-l-4 border-brand-200 pl-8 sm:pl-12">
+
+          <li class="relative" data-reveal>
+            <span class="absolute -left-[3.15rem] top-6 flex h-10 w-10 items-center justify-center rounded-full bg-brand-300 font-display font-bold text-brand-900 ring-4 ring-brand-50 sm:-left-[4.15rem]">1</span>
+            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg">
               <div class="flex flex-wrap gap-2 text-xs font-semibold">
-                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic</span>
-                <span class="rounded-full bg-accent-100 px-3 py-1 text-accent-600">Year</span>
+                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2015</span>
+                <span class="rounded-full bg-emerald-100 px-3 py-1 text-emerald-700">Randomized clinical trial</span>
+                <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">99 patients, ages 11–22</span>
               </div>
-              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Plain-language headline for the finding</h3>
-              <p class="mt-2 text-slate-600">What they studied, what they found, and why it matters, in two or three sentences.</p>
-              <a href="#" class="mt-4 inline-block font-semibold text-brand-600 underline">Read the paper ↗</a>
+              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Five days of strict rest didn't help, and may have made things worse</h3>
+              <p class="mt-3 text-slate-700">Patients seen in a children's emergency room were told either to rest completely for 5 days (no school, no activity) or to rest 1–2 days and then ease back into normal life. The strict-rest group recovered no better, and reported more symptoms along the way.</p>
+              <p class="mt-3 rounded-xl bg-brand-50 p-4 text-sm text-brand-800"><strong>What changed:</strong> doctors moved away from long periods of total rest toward a short rest followed by a gradual return to activity.</p>
+              <p class="mt-4 text-sm text-slate-500">Thomas DG, Apps JN, Hoffmann RG, McCrea M, Hammeke T. Benefits of strict rest after acute concussion: a randomized controlled trial. <em>Pediatrics</em>. 2015;135(2):213–223.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+                <a href="https://pubmed.ncbi.nlm.nih.gov/25560444/" target="_blank" rel="noopener" class="rounded-full bg-brand-700 px-4 py-2 text-white hover:bg-brand-800">Read the summary ↗</a>
+                <a href="https://doi.org/10.1542/peds.2014-0966" target="_blank" rel="noopener" class="rounded-full px-4 py-2 text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50">DOI: 10.1542/peds.2014-0966</a>
+              </div>
             </article>
-            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+          </li>
+
+          <li class="relative" data-reveal>
+            <span class="absolute -left-[3.15rem] top-6 flex h-10 w-10 items-center justify-center rounded-full bg-brand-500 font-display font-bold text-white ring-4 ring-brand-50 sm:-left-[4.15rem]">2</span>
+            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg">
               <div class="flex flex-wrap gap-2 text-xs font-semibold">
-                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">Topic</span>
-                <span class="rounded-full bg-accent-100 px-3 py-1 text-accent-600">Year</span>
+                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2019</span>
+                <span class="rounded-full bg-emerald-100 px-3 py-1 text-emerald-700">Randomized clinical trial</span>
+                <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">103 teen athletes</span>
               </div>
-              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Plain-language headline for the finding</h3>
-              <p class="mt-2 text-slate-600">What they studied, what they found, and why it matters, in two or three sentences.</p>
-              <a href="#" class="mt-4 inline-block font-semibold text-brand-600 underline">Read the paper ↗</a>
+              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Light exercise helped teens recover faster</h3>
+              <p class="mt-3 text-slate-700">Teen athletes with a recent sports concussion did either gentle aerobic exercise, kept below the point where symptoms got worse, or stretching. The exercise group recovered in about 13 days, compared with about 17 days for the stretching group.</p>
+              <p class="mt-3 rounded-xl bg-brand-50 p-4 text-sm text-brand-800"><strong>What changed:</strong> carefully controlled light exercise became part of concussion treatment, instead of something to avoid.</p>
+              <p class="mt-4 text-sm text-slate-500">Leddy JJ, Haider MN, Ellis MJ, et al. Early subthreshold aerobic exercise for sport-related concussion: a randomized clinical trial. <em>JAMA Pediatrics</em>. 2019;173(4):319–325.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6450274/" target="_blank" rel="noopener" class="rounded-full bg-brand-700 px-4 py-2 text-white hover:bg-brand-800">Read free full text ↗</a>
+                <a href="https://doi.org/10.1001/jamapediatrics.2018.4397" target="_blank" rel="noopener" class="rounded-full px-4 py-2 text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50">DOI: 10.1001/jamapediatrics.2018.4397</a>
+              </div>
             </article>
+          </li>
+
+          <li class="relative" data-reveal>
+            <span class="absolute -left-[3.15rem] top-6 flex h-10 w-10 items-center justify-center rounded-full bg-accent-500 font-display font-bold text-white ring-4 ring-brand-50 sm:-left-[4.15rem]">3</span>
+            <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg">
+              <div class="flex flex-wrap gap-2 text-xs font-semibold">
+                <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2021</span>
+                <span class="rounded-full bg-emerald-100 px-3 py-1 text-emerald-700">Randomized clinical trial</span>
+                <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">125 patients, ages 12–25</span>
+              </div>
+              <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Skipping screens for two days shortened symptoms</h3>
+              <p class="mt-3 text-slate-700">Emergency room patients with a concussion were either allowed screens (phones, TV, computers) or asked to avoid them for the first 48 hours. Those who avoided screens had symptoms for about 3.5 days, compared with about 8 days.</p>
+              <p class="mt-3 rounded-xl bg-brand-50 p-4 text-sm text-brand-800"><strong>What changed:</strong> it's the first trial-based evidence for limiting screens right after a concussion. Because it's a single study at one hospital, the authors call it preliminary.</p>
+              <p class="mt-4 text-sm text-slate-500">Macnow T, Curran T, Tolliday C, et al. Effect of screen time on recovery from concussion: a randomized clinical trial. <em>JAMA Pediatrics</em>. 2021;175(11):1124–1131.</p>
+              <div class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8424526/" target="_blank" rel="noopener" class="rounded-full bg-brand-700 px-4 py-2 text-white hover:bg-brand-800">Read free full text ↗</a>
+                <a href="https://doi.org/10.1001/jamapediatrics.2021.2782" target="_blank" rel="noopener" class="rounded-full px-4 py-2 text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50">DOI: 10.1001/jamapediatrics.2021.2782</a>
+              </div>
+            </article>
+          </li>
+        </ol>
+
+        <div class="mt-10 rounded-3xl bg-brand-900 p-8 text-white" data-reveal>
+          <p class="font-display text-2xl font-bold">The takeaway</p>
+          <p class="mt-2 text-brand-100">Today's advice is a short rest (about a day or two), limited screens at first, and then a gradual, symptom-guided return to light activity, not days in a dark room.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FROM THE LAB: interviewee's research -->
+    <section id="from-the-lab" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-20 sm:px-6">
+      <div class="grid gap-10 lg:grid-cols-5">
+        <div class="lg:col-span-2" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">From the lab</p>
+          <h2 class="mt-2 font-display text-4xl font-bold text-brand-900">Studying memory after a concussion</h2>
+          <p class="mt-4 text-lg text-slate-600">
+            Gabriel Nah, a postdoctoral researcher in Dr. Rachel Rowe's lab at CU Boulder, studies how mild brain injury affects memory, in rats and in college athletes.
+          </p>
+          <div class="mt-6 rounded-2xl border-l-4 border-accent-500 bg-accent-100/60 p-5 text-sm text-slate-700">
+            <p class="font-semibold text-accent-600">What's a preprint?</p>
+            <p class="mt-1">A preprint is a study shared publicly <em>before</em> other scientists have formally reviewed it (peer review). It's a way to share findings quickly, but its conclusions may still change.</p>
           </div>
-          <!-- Paper breakdown video: replace this box with a YouTube <iframe> -->
-          <div class="lg:col-span-2" data-reveal>
-            <div class="sticky top-24 flex aspect-[4/5] flex-col items-center justify-center rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] p-8 text-center text-white shadow-xl">
-              <span class="flex h-16 w-16 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/30">
-                <svg class="ml-1 h-7 w-7" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-              </span>
-              <p class="mt-4 font-display text-xl font-bold">Paper breakdown video</p>
-              <p class="mt-1 text-sm text-brand-200">Coming soon</p>
+          <!-- Researcher interview: replace this box with a YouTube <iframe> -->
+          <div class="mt-6 flex aspect-video items-center justify-center rounded-2xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] text-center text-white">
+            <span><span class="block font-display text-lg font-bold">Interview: Gabriel Nah</span><span class="text-sm text-brand-200">Video coming soon</span></span>
+          </div>
+        </div>
+
+        <div class="space-y-5 lg:col-span-3">
+          <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2025</span>
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-amber-700">Preprint · not yet peer reviewed</span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">Rats</span>
             </div>
-          </div>
+            <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">A mild brain injury briefly disrupted "what happened where" memory</h3>
+            <p class="mt-3 text-slate-700">Rats learned to remember which smells they had met in which setting, a kind of everyday "episodic" memory. After a mild head injury, their performance dropped by more than 10% for the first four days, then recovered by days 5–8. Uninjured rats were unaffected.</p>
+            <p class="mt-4 text-sm text-slate-500">Nah GD, Antonopoulos MN, Hohmann AG, Port N, Crystal JD. Mild traumatic brain injury impairs episodic memory in rats. <em>bioRxiv</em> (preprint). 2025.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12247738/" target="_blank" rel="noopener" class="rounded-full bg-brand-700 px-4 py-2 text-white hover:bg-brand-800">Read free full text ↗</a>
+              <a href="https://doi.org/10.1101/2025.04.28.651041" target="_blank" rel="noopener" class="rounded-full px-4 py-2 text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50">DOI: 10.1101/2025.04.28.651041</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl bg-white p-7 shadow-sm ring-1 ring-brand-100 transition hover:shadow-lg" data-reveal>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2025</span>
+              <span class="rounded-full bg-amber-100 px-3 py-1 text-amber-700">Preprint · not yet peer reviewed</span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">Rats</span>
+            </div>
+            <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Injured rats had more trouble remembering where they'd been</h3>
+            <p class="mt-3 text-slate-700">Rats searched a maze with eight arms for food, which tests short-term "working memory" for places. After a mild head injury, the injured rats got worse at the task, while uninjured rats kept improving.</p>
+            <p class="mt-4 text-sm text-slate-500">Nah GD, Hohmann AG, Port N, Crystal JD. Mild traumatic brain injury impairs spatial working memory in rats. <em>bioRxiv</em> (preprint). 2025.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12247900/" target="_blank" rel="noopener" class="rounded-full bg-brand-700 px-4 py-2 text-white hover:bg-brand-800">Read free full text ↗</a>
+              <a href="https://doi.org/10.1101/2025.04.28.650881" target="_blank" rel="noopener" class="rounded-full px-4 py-2 text-brand-700 ring-1 ring-brand-200 hover:bg-brand-50">DOI: 10.1101/2025.04.28.650881</a>
+            </div>
+          </article>
+
+          <article class="rounded-3xl border-2 border-dashed border-brand-200 p-7" data-reveal>
+            <div class="flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-full bg-brand-100 px-3 py-1 text-brand-700">2025</span>
+              <span class="rounded-full bg-sky-100 px-3 py-1 text-sky-700">Conference abstract</span>
+              <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-600">College athletes</span>
+            </div>
+            <h3 class="mt-3 font-display text-2xl font-bold text-brand-900">Do men and women's memories recover differently after a sports concussion?</h3>
+            <p class="mt-3 text-slate-700">Using data from the NCAA–Department of Defense CARE Consortium, a large study of concussions in college athletes, this project compares memory performance after concussion in male and female athletes.</p>
+            <!-- TODO: add the findings once you get them from the interview or the authors -->
+            <p class="mt-3 text-sm italic text-slate-500">Findings coming soon from our interview.</p>
+            <p class="mt-4 text-sm text-slate-500">Nah G, Lugo A, Rooks L, Crystal J, Port N, Rowe R. Evaluating sex differences in memory performance following sport-related concussions: findings from the NCAA-DoD CARE Consortium. <em>Journal of Neurotrauma</em>. 2025;42(13–14). Abstract.</p>
+          </article>
         </div>
       </div>
     </section>
