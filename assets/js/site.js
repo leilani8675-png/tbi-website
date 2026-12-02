@@ -7,7 +7,7 @@
 */
 
 const SITE_NAME = 'TBI';
-const SITE_TAGLINE = 'A Center for Information';
+const SITE_TAGLINE = 'The Truth Behind the Injury';
 
 const NAV_LINKS = [
   { key: 'home',        label: 'Home',                href: 'index.html' },
@@ -200,8 +200,36 @@ const QUIZ = [
     answer: 0,
     explain: 'Light sensitivity, headaches, and confusion are among the most common symptoms. See the Medical Information page for more.',
   },
-  // TODO: add more questions, e.g.
-  // { q: '...', options: ['A', 'B', 'C'], answer: 2, explain: '...' },
+  // Questions below come from the papers on the Research page. Each explanation links to its paper card.
+  {
+    q: 'After a concussion, is it best to rest completely for five days?',
+    options: ['Yes, the more rest the better', 'No, a short rest and then a gradual return to activity'],
+    answer: 1,
+    explain: 'In a 2015 trial, teens told to rest strictly for 5 days recovered no better than those who rested 1–2 days and then eased back into activity, and they reported more symptoms.',
+    link: 'research.html#paper-rest',
+  },
+  {
+    q: 'Teen athletes who did light aerobic exercise (kept below the point where symptoms got worse) after a concussion recovered…',
+    options: ['Faster', 'Slower', 'No differently'],
+    answer: 0,
+    explain: 'In a 2019 trial, the exercise group recovered in about 13 days, compared with about 17 days for a group that only stretched.',
+    link: 'research.html#paper-exercise',
+  },
+  {
+    q: 'In a 2021 study, people who avoided screens for the first 48 hours after a concussion had symptoms for about how long?',
+    options: ['About 3.5 days', 'About 8 days', 'About 3 weeks'],
+    answer: 0,
+    explain: 'Those who avoided screens had symptoms for about 3.5 days, compared with about 8 days for people allowed screen time.',
+    link: 'research.html#paper-screens',
+  },
+  {
+    q: 'In a 2025 study of rats, how long did a mild brain injury disrupt memory for "what happened where"?',
+    options: ['About four days, then it recovered', 'It never recovered', 'It had no effect'],
+    answer: 0,
+    explain: 'Memory performance dropped for the first four days after injury, then recovered by days 5–8. This study is a preprint, so it hasn’t been peer reviewed yet.',
+    link: 'research.html#paper-nah-episodic',
+  },
+  // To add a question, copy a block above. "link" is optional.
 ];
 
 function renderQuiz() {
@@ -243,6 +271,7 @@ function renderQuiz() {
         document.getElementById('quiz-feedback').innerHTML = `
           <p class="font-semibold ${correct ? 'text-emerald-300' : 'text-accent-300'}">${correct ? 'Correct!' : 'Not quite.'}</p>
           <p class="mt-1 text-brand-100">${item.explain}</p>
+          ${item.link ? `<a href="${item.link}" class="mt-2 inline-block text-sm font-semibold text-accent-300 underline hover:text-white">Read the study behind this answer →</a>` : ''}
           <button id="quiz-next" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < QUIZ.length ? 'Next question' : 'See my score'}</button>`;
         document.getElementById('quiz-next').onclick = () => { i++; show(); };
       };
