@@ -11,8 +11,8 @@ const SITE_TAGLINE = 'The Truth Behind the Injury';
 
 const NAV_LINKS = [
   { key: 'home',        label: 'Home',                href: 'index.html' },
-  { key: 'medical',     label: 'Medical Information', href: 'medical.html' },
   { key: 'experiences', label: 'First Hand Stories',  href: 'experiences.html' },
+  { key: 'medical',     label: 'Medical Information', href: 'medical.html' },
   { key: 'research',    label: 'Research',            href: 'research.html' },
   { key: 'resources',   label: 'Resources',           href: 'resources.html' },
 ];
