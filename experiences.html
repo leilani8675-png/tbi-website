@@ -54,15 +54,25 @@
     <section class="bg-brand-50 py-20">
       <article class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
         <div class="lg:order-2" data-reveal>
-          <div class="relative">
+          <!-- Personal story video (YouTube Short: https://youtube.com/shorts/UUD9pKA97bA — must be Public or Unlisted to play here) -->
+          <div class="relative mx-auto w-full max-w-xs">
             <div class="absolute -bottom-4 -left-4 h-full w-full rounded-3xl bg-brand-200"></div>
-            <img src="assets/images/story-2.jpg" data-placeholder="Photo or video for story 2" alt="" class="relative aspect-video w-full rounded-3xl object-cover">
+            <div class="relative aspect-[9/16] overflow-hidden rounded-3xl bg-brand-900 shadow-2xl">
+              <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/UUD9pKA97bA"
+                title="Personal story video" loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
           </div>
+          <p class="mt-6 text-center text-sm text-slate-500">Video not loading? <a class="font-semibold text-brand-600 underline" href="https://youtube.com/shorts/UUD9pKA97bA" target="_blank" rel="noopener">Watch it on YouTube</a></p>
         </div>
         <div class="lg:order-1" data-reveal>
-          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Story 02</p>
-          <h2 class="mt-2 font-display text-4xl font-bold italic text-brand-900 sm:text-5xl">“Story title”</h2>
-          <p class="mt-5 text-lg leading-relaxed text-slate-700">TODO: one or two sentences introducing this person and what happened to them.</p>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Story 02 · Student</p>
+          <h2 class="mt-2 font-display text-4xl font-bold italic text-brand-900 sm:text-5xl">“It changed how I see”</h2>
+          <p class="mt-5 text-lg leading-relaxed text-slate-700">A college student who hit their head while skiing and was never diagnosed with a concussion. They still live with lasting changes to their vision.</p>
+          <div class="mt-6 rounded-2xl border-l-4 border-brand-500 bg-white p-5">
+            <p class="text-sm font-semibold text-brand-600">Why this story matters</p>
+            <p class="mt-1 text-slate-700">Not every concussion is obvious or gets checked. Some effects, like <a href="medical.html#long-term" class="font-semibold text-brand-600 underline">post-trauma vision syndrome</a>, can last long after the injury.</p>
+          </div>
         </div>
       </article>
     </section>
