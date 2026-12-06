@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js?v=6"></script>
+  <script src="assets/js/tailwind-config.js?v=7"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="medical"></div>
@@ -205,15 +205,10 @@
         <div class="text-center" data-reveal>
           <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Quiz</p>
           <h2 class="mt-2 font-display text-4xl font-bold">Identification of Symptoms Quiz</h2>
-          <p class="mt-3 text-brand-200">Take this quiz to test your understanding.</p>
+          <p class="mt-3 text-brand-200">Five quick questions based on the interview with Alanna De Sibour, PA.</p>
         </div>
-        <div class="mt-10 overflow-hidden rounded-3xl bg-white shadow-2xl" data-reveal>
-          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeho4-BgRuZ6v3VvR2MsuwtMU8Ps1ssTxPfRuiztx2TbjveCw/viewform?embedded=true"
-            title="Identification of Symptoms Quiz" class="h-[42rem] w-full" loading="lazy">Loading…</iframe>
-        </div>
-        <p class="mt-4 text-center text-sm text-brand-200">
-          Trouble seeing the quiz? <a class="font-semibold text-accent-300 underline" href="https://docs.google.com/forms/d/e/1FAIpQLSeho4-BgRuZ6v3VvR2MsuwtMU8Ps1ssTxPfRuiztx2TbjveCw/viewform" target="_blank" rel="noopener">Open it in a new tab</a>
-        </p>
+        <div id="symptoms-quiz-box" class="mx-auto mt-10 max-w-3xl rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] p-8 shadow-2xl ring-1 ring-white/10" data-reveal></div>
+        <p class="mt-4 text-center text-sm text-brand-200">No sign-up, and your score isn't saved.</p>
       </div>
     </section>
 
@@ -247,6 +242,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js?v=6"></script>
+  <script src="assets/js/site.js?v=7"></script>
 </body>
 </html>
