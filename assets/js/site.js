@@ -232,48 +232,93 @@ const QUIZ = [
   // To add a question, copy a block above. "link" is optional.
 ];
 
-function renderQuiz() {
-  const root = document.getElementById('quiz');
+/* ---------- Symptoms quiz (medical page) ----------
+   Same format as the home quiz. "answer" can be a list when more than one option is right.
+*/
+const SYMPTOMS_QUIZ = [
+  {
+    q: 'True or false: a person with a TBI may have emotional changes, like irritability, more sadness, or anxiety.',
+    options: ['True', 'False'],
+    answer: 0,
+    explain: 'Mood changes are common. Alanna De Sibour, PA, says people often feel more emotional, extra tearful, or extra angry after a concussion.',
+    link: 'medical.html#symptoms',
+    linkText: 'See the symptoms map →',
+  },
+  {
+    q: 'Does a person have to have all of these symptoms to have a concussion?',
+    options: ['Yes', 'No'],
+    answer: 1,
+    explain: 'Everyone’s concussion is different. Someone might have only a few symptoms, and which ones they have can vary a lot from person to person.',
+  },
+  {
+    q: 'What is the most common physical symptom of a concussion?',
+    options: ['Increased appetite', 'Death', 'Headache', 'Irritability'],
+    answer: 2,
+    explain: 'Headache is the most common physical symptom. That’s why it’s the biggest word on the symptoms map.',
+    link: 'medical.html#symptoms',
+    linkText: 'See the symptoms map →',
+  },
+  {
+    q: 'Which of these are cognitive (thinking) changes that can come with a TBI?',
+    options: ['Light sensitivity', 'Difficulty concentrating', 'Confusion', 'Fatigue'],
+    answer: [1, 2],
+    explain: 'Difficulty concentrating and confusion both affect thinking. Light sensitivity and fatigue are physical symptoms.',
+  },
+  {
+    q: 'What is the condition called when concussion symptoms last for a long time?',
+    options: ['Central nervous system (CNS)', 'Post-concussion syndrome (PCS)', 'Traumatic brain injury (TBI)', 'Post-traumatic headache (PTH)'],
+    answer: 1,
+    explain: 'Post-concussion syndrome (PCS) is when symptoms like headaches, dizziness, and trouble concentrating last for weeks, months, or longer. Problems such as post-trauma vision syndrome can be part of it.',
+    link: 'medical.html#long-term',
+    linkText: 'Learn about long-term symptoms →',
+  },
+];
+
+function renderQuiz(rootId = 'quiz', data = QUIZ, endHtml = `<p class="mt-2 text-brand-100">Want to learn more? Visit the <a class="font-semibold text-accent-300 underline" href="medical.html">Medical Information</a> page.</p>`) {
+  const root = document.getElementById(rootId);
   if (!root) return;
   let i = 0, score = 0;
+  const id = s => `${rootId}-${s}`;
+  const isRight = (item, n) => Array.isArray(item.answer) ? item.answer.includes(n) : n === item.answer;
 
   const show = () => {
-    if (i >= QUIZ.length) {
+    if (i >= data.length) {
       root.innerHTML = `
-        <p class="font-display text-3xl font-bold text-white">You got ${score} of ${QUIZ.length}!</p>
-        <p class="mt-2 text-brand-100">Want to learn more? Visit the <a class="font-semibold text-accent-300 underline" href="medical.html">Medical Information</a> page.</p>
-        <button class="mt-6 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400" id="quiz-restart">Try again</button>`;
-      document.getElementById('quiz-restart').onclick = () => { i = 0; score = 0; show(); };
+        <p class="font-display text-3xl font-bold text-white">You got ${score} of ${data.length}!</p>
+        ${endHtml}
+        <button class="mt-6 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400" id="${id('restart')}">Try again</button>`;
+      document.getElementById(id('restart')).onclick = () => { i = 0; score = 0; show(); };
       return;
     }
-    const item = QUIZ[i];
+    const item = data[i];
     root.innerHTML = `
       <div class="flex items-center justify-between text-sm font-semibold text-brand-200">
-        <span>Question ${i + 1} of ${QUIZ.length}</span>
-        <span class="flex gap-1">${QUIZ.map((_, n) => `<span class="h-1.5 w-6 rounded-full ${n <= i ? 'bg-accent-400' : 'bg-white/20'}"></span>`).join('')}</span>
+        <span>Question ${i + 1} of ${data.length}</span>
+        <span class="flex gap-1">${data.map((_, n) => `<span class="h-1.5 w-6 rounded-full ${n <= i ? 'bg-accent-400' : 'bg-white/20'}"></span>`).join('')}</span>
       </div>
       <p class="mt-4 font-display text-2xl font-bold text-white">${item.q}</p>
-      <div class="mt-6 grid gap-3 sm:grid-cols-${Math.min(item.options.length, 3)}">
+      ${Array.isArray(item.answer) ? '<p class="mt-1 text-sm text-brand-200">More than one answer is right. Pick one.</p>' : ''}
+      <div class="mt-6 grid gap-3 sm:grid-cols-${item.options.length === 4 ? 2 : Math.min(item.options.length, 3)}">
         ${item.options.map((o, n) => `<button data-n="${n}" class="quiz-opt rounded-xl bg-white/10 px-4 py-3 text-left font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20">${o}</button>`).join('')}
       </div>
-      <div id="quiz-feedback" class="mt-6"></div>`;
+      <div id="${id('feedback')}" class="mt-6"></div>`;
 
     root.querySelectorAll('.quiz-opt').forEach(btn => {
       btn.onclick = () => {
-        const correct = Number(btn.dataset.n) === item.answer;
+        const correct = isRight(item, Number(btn.dataset.n));
         if (correct) score++;
         root.querySelectorAll('.quiz-opt').forEach(b => {
           b.disabled = true;
           b.classList.remove('hover:bg-white/20');
-          if (Number(b.dataset.n) === item.answer) b.classList.add('!bg-emerald-500/30', 'ring-emerald-300');
+          if (isRight(item, Number(b.dataset.n))) b.classList.add('!bg-emerald-500/30', 'ring-emerald-300');
         });
         if (!correct) btn.classList.add('!bg-accent-500/30', 'ring-accent-300');
-        document.getElementById('quiz-feedback').innerHTML = `
+        document.getElementById(id('feedback')).innerHTML = `
           <p class="font-semibold ${correct ? 'text-emerald-300' : 'text-accent-300'}">${correct ? 'Correct!' : 'Not quite.'}</p>
           <p class="mt-1 text-brand-100">${item.explain}</p>
-          ${item.link ? `<a href="${item.link}" class="mt-2 inline-block text-sm font-semibold text-accent-300 underline hover:text-white">Read the study behind this answer →</a>` : ''}
-          <button id="quiz-next" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < QUIZ.length ? 'Next question' : 'See my score'}</button>`;
-        document.getElementById('quiz-next').onclick = () => { i++; show(); };
+          ${item.link ? `<a href="${item.link}" class="mt-2 inline-block text-sm font-semibold text-accent-300 underline hover:text-white">${item.linkText || 'Read the study behind this answer →'}</a>` : ''}
+          <button id="${id('next')}" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < data.length ? 'Next question' : 'See my score'}</button>`;
+        document.getElementById(id('next')).onclick = () => { i++; show(); };
       };
     });
   };
@@ -288,3 +333,4 @@ setupWordCloud();
 setupChecklist();
 setupCarousel();
 renderQuiz();
+renderQuiz('symptoms-quiz-box', SYMPTOMS_QUIZ, `<p class="mt-2 text-brand-100">Want to review? Go back to the <a class="font-semibold text-accent-300 underline" href="#symptoms">symptoms map</a>, or try the <a class="font-semibold text-accent-300 underline" href="index.html#quiz">quiz on the home page</a>.</p>`);
