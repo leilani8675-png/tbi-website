@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js?v=8"></script>
+  <script src="assets/js/tailwind-config.js?v=9"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="medical"></div>
@@ -76,9 +76,10 @@
         </div>
 
         <!-- Each word: data-group = body | thinking | mood. Change text size to change emphasis. -->
-        <div id="symptom-cloud" class="mt-8 flex min-h-[22rem] flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-3xl bg-white px-6 py-12 text-center font-semibold shadow-xl shadow-brand-900/5 ring-1 ring-brand-100" data-reveal>
+        <div id="symptom-cloud" class="mt-8 flex min-h-[22rem] flex-wrap items-center justify-center gap-x-8 gap-y-4 rounded-3xl bg-white px-6 py-12 text-center font-semibold shadow-xl shadow-brand-900/5 ring-1 ring-brand-100" data-reveal>
           <span data-group="thinking" class="text-3xl text-brand-600 transition duration-300">difficulty concentrating</span>
           <span data-group="body" class="text-2xl text-accent-600 transition duration-300">nausea</span>
+          <span data-group="thinking" class="text-2xl text-brand-700 transition duration-300">memory problems<sup class="ml-0.5 text-base text-accent-500">★</sup></span>
           <span data-group="mood" class="text-4xl font-bold text-brand-500 transition duration-300 sm:text-5xl">more emotional</span>
           <span data-group="body" class="text-xl text-brand-700 transition duration-300">sometimes vomiting</span>
           <span data-group="body" class="text-6xl font-bold text-brand-500 transition duration-300 sm:text-8xl">headache</span>
@@ -87,10 +88,9 @@
           <span data-group="body" class="text-5xl font-bold text-accent-500 transition duration-300 sm:text-7xl">sensitivity to light</span>
           <span data-group="mood" class="text-2xl text-accent-600 transition duration-300">extra angry</span>
           <span data-group="thinking" class="text-2xl text-brand-600 transition duration-300">not feeling 100% there</span>
-          <span data-group="thinking" class="text-2xl text-brand-700 transition duration-300">memory problems<sup class="ml-0.5 text-base text-accent-500">★</sup></span>
           <span data-group="longterm" class="text-4xl font-bold italic text-brand-900 transition duration-300 sm:text-5xl">post-trauma vision syndrome</span>
           <span data-group="longterm" class="text-2xl italic text-accent-600 transition duration-300">blurry or double vision</span>
-          <span data-group="longterm" class="text-2xl italic text-brand-700 transition duration-300">worse symptoms with each concussion</span>
+          <span data-group="longterm" class="text-2xl italic text-brand-400 transition duration-300">worse symptoms with each concussion</span>
         </div>
 
         <!-- Research spotlight: connects the word cloud to papers on the Research page -->
@@ -246,6 +246,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js?v=8"></script>
+  <script src="assets/js/site.js?v=9"></script>
 </body>
 </html>

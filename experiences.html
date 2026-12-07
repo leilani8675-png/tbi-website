@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js?v=8"></script>
+  <script src="assets/js/tailwind-config.js?v=9"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="experiences"></div>
@@ -28,12 +28,17 @@
     <!-- FEATURED STORY -->
     <section class="mx-auto max-w-6xl px-4 py-20 sm:px-6">
       <article class="grid items-center gap-10 lg:grid-cols-2">
-        <!-- VIDEO / PHOTO for this story.
-             For a video: upload to YouTube (Unlisted), Share > Embed, and replace this <img>
-             with an <iframe class="aspect-video w-full rounded-3xl" src="https://www.youtube-nocookie.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-        <div class="relative" data-reveal>
-          <div class="absolute -bottom-4 -right-4 h-full w-full rounded-3xl bg-accent-300"></div>
-          <img src="assets/images/story-football.jpg" data-placeholder="Photo or video for “Don’t take me off the field”" alt="" class="relative aspect-video w-full rounded-3xl object-cover">
+        <!-- Story video (YouTube Short: https://youtube.com/shorts/UUD9pKA97bA — must be Public or Unlisted to play here) -->
+        <div data-reveal>
+          <div class="relative mx-auto w-full max-w-xs">
+            <div class="absolute -bottom-4 -right-4 h-full w-full rounded-3xl bg-accent-300"></div>
+            <div class="relative aspect-[9/16] overflow-hidden rounded-3xl bg-brand-900 shadow-2xl">
+              <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/UUD9pKA97bA"
+                title="Story video: Don’t take me off the field" loading="lazy"
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+          </div>
+          <p class="mt-6 text-center text-sm text-slate-500">Video not loading? <a class="font-semibold text-brand-600 underline" href="https://youtube.com/shorts/UUD9pKA97bA" target="_blank" rel="noopener">Watch it on YouTube</a></p>
         </div>
         <div data-reveal>
           <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Story 01 · Athlete</p>
@@ -53,17 +58,10 @@
     <!-- SECOND STORY -->
     <section class="bg-brand-50 py-20">
       <article class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2">
-        <div class="lg:order-2" data-reveal>
-          <!-- Personal story video (YouTube Short: https://youtube.com/shorts/UUD9pKA97bA — must be Public or Unlisted to play here) -->
-          <div class="relative mx-auto w-full max-w-xs">
-            <div class="absolute -bottom-4 -left-4 h-full w-full rounded-3xl bg-brand-200"></div>
-            <div class="relative aspect-[9/16] overflow-hidden rounded-3xl bg-brand-900 shadow-2xl">
-              <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/UUD9pKA97bA"
-                title="Personal story video" loading="lazy"
-                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-            </div>
-          </div>
-          <p class="mt-6 text-center text-sm text-slate-500">Video not loading? <a class="font-semibold text-brand-600 underline" href="https://youtube.com/shorts/UUD9pKA97bA" target="_blank" rel="noopener">Watch it on YouTube</a></p>
+        <div class="relative lg:order-2" data-reveal>
+          <!-- VIDEO / PHOTO for this story: add assets/images/story-2.jpg, or replace with a YouTube <iframe> -->
+          <div class="absolute -bottom-4 -left-4 h-full w-full rounded-3xl bg-brand-200"></div>
+          <img src="assets/images/story-2.jpg" data-placeholder="Photo or video for “It changed how I see”" alt="" class="relative aspect-video w-full rounded-3xl object-cover">
         </div>
         <div class="lg:order-1" data-reveal>
           <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-600">Story 02 · Student</p>
@@ -101,6 +99,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js?v=8"></script>
+  <script src="assets/js/site.js?v=9"></script>
 </body>
 </html>
