@@ -302,9 +302,9 @@ const SYMPTOMS_QUIZ = [
   {
     q: 'What are some long-term effects of multiple concussions?',
     options: ['Symptoms can get more severe with each concussion', 'There are none', 'Losing the ability to walk and talk', 'Paralysis', 'Post-trauma vision syndrome'],
-    answer: [0, 4],
+    answer: [0, 2, 4],
     multi: true,
-    explain: 'With more concussions, symptoms can get more severe each time. Some people also develop long-lasting problems like post-trauma vision syndrome.',
+    explain: 'With more concussions, symptoms can get more severe each time. In serious cases, repeated brain injuries can affect a person’s ability to walk and talk, and some people develop long-lasting problems like post-trauma vision syndrome.',
     link: 'medical.html#long-term',
     linkText: 'Learn about long-term symptoms →',
   },
