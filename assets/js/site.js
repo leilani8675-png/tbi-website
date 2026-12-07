@@ -88,7 +88,7 @@ function renderFooter() {
       </div>
     </div>
     <div class="border-t border-white/10 py-5 text-center text-xs text-brand-300">
-      © ${year} ${SITE_NAME}: ${SITE_TAGLINE} · <!-- TODO: team member names --> Team names here
+      © ${year} ${SITE_NAME}: ${SITE_TAGLINE} · Created by Iona &amp; Anna
     </div>
   </footer>`;
 }
