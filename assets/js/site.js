@@ -239,9 +239,9 @@ const QUIZ = [
 const SYMPTOMS_QUIZ = [
   {
     q: 'What is the neurocognitive disorder associated with a chronic concussion?',
-    options: ['Post-traumatic headache (PTH)', 'Traumatic brain injury (TBI)', 'Post-concussion syndrome (PCS)', 'Central nervous system (CNS)'],
-    answer: 2,
-    explain: 'Post-concussion syndrome (PCS) is when concussion symptoms, like headaches, dizziness, and trouble concentrating, last for weeks, months, or longer.',
+    options: ['Post-traumatic headache (PTH)', 'Traumatic brain injury (TBI)', 'Peripheral neuropathy (PN)', 'Central nervous system (CNS)'],
+    answer: 1,
+    explain: 'A concussion is a mild traumatic brain injury (TBI). When concussions happen again and again or their effects last, TBI can lead to long-term problems with thinking, memory, and mood.',
     link: 'medical.html#long-term',
     linkText: 'Learn about long-term symptoms →',
   },
