@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js?v=9"></script>
+  <script src="assets/js/tailwind-config.js?v=10"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="research"></div>
@@ -258,8 +258,21 @@
       </div>
     </section>
 
+    <!-- RESEARCHER INTERVIEW QUIZ -->
+    <section id="researcher-quiz" class="scroll-mt-24 bg-brand-900 py-20 text-white">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <div class="text-center" data-reveal>
+          <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Quiz</p>
+          <h2 class="mt-2 font-display text-4xl font-bold">Inside the Lab Quiz</h2>
+          <p class="mt-3 text-brand-200">Eight quick questions based on our interview with researcher Gabriel Nah.</p>
+        </div>
+        <div id="researcher-quiz-box" class="mx-auto mt-10 max-w-3xl rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] p-8 shadow-2xl ring-1 ring-white/10" data-reveal></div>
+        <p class="mt-4 text-center text-sm text-brand-200">No sign-up, and your score isn't saved.</p>
+      </div>
+    </section>
+
     <!-- CALL TO ACTION -->
-    <section class="px-4 pb-20 sm:px-6">
+    <section id="take-action" class="scroll-mt-24 px-4 py-20 sm:px-6">
       <div class="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-[linear-gradient(135deg,#2e1c66,#3b2680_50%,#cf4a65)] p-10 text-white shadow-2xl sm:p-14" data-reveal>
         <div aria-hidden="true" class="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-white/10 blur-2xl"></div>
         <p class="relative text-sm font-bold uppercase tracking-[0.2em] text-accent-100">What can you do?</p>
@@ -294,6 +307,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js?v=9"></script>
+  <script src="assets/js/site.js?v=10"></script>
 </body>
 </html>
