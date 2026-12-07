@@ -195,9 +195,11 @@ const QUIZ = [
   },
   {
     q: 'Which of these is a common concussion symptom?',
-    options: ['Sensitivity to light', 'A sore throat', 'A rash'],
-    answer: 0,
-    explain: 'Light sensitivity, headaches, and confusion are among the most common symptoms. See the Medical Information page for more.',
+    options: ['Itchy, watery eyes', 'A fever', 'Sensitivity to light', 'Muscle cramps'],
+    answer: 2,
+    explain: 'Light sensitivity is one of the most common concussion symptoms, along with headache, nausea, and trouble concentrating. Itchy eyes, fevers, and muscle cramps usually point to something else, like allergies or an infection.',
+    link: 'medical.html#symptoms',
+    linkText: 'See the symptoms map →',
   },
   // Questions below come from the papers on the Research page. Each explanation links to its paper card.
   {
@@ -316,6 +318,62 @@ const SYMPTOMS_QUIZ = [
   },
 ];
 
+/* ---------- Researcher interview quiz (research page) ---------- */
+const RESEARCHER_QUIZ = [
+  {
+    q: 'What does Gabriel study in the Rowe Lab at CU Boulder?',
+    options: ['How helmets prevent concussions', 'Possible treatments for sleep problems after a TBI', 'How concussions affect vision', 'Blood tests for diagnosing concussions'],
+    answer: 1,
+    explain: 'Gabriel tests possible therapies for the sleep problems people have after a TBI, like trouble falling asleep, staying asleep, and broken-up sleep.',
+  },
+  {
+    q: 'Gabriel compares microglia, the brain’s immune cells, to what?',
+    options: ['Messengers that carry signals', 'Trash collectors that clean up debris', 'Batteries that power brain cells', 'Walls that protect the brain'],
+    answer: 1,
+    explain: 'Microglia move around the brain cleaning up debris. After a brain injury, they can overreact and cause harmful inflammation.',
+  },
+  {
+    q: 'A TBI has a primary injury (the impact itself) and a secondary injury. What is the secondary injury?',
+    options: ['A second hit to the head', 'The brain’s immune response, which can last days to years', 'A headache the next day', 'Swelling of the scalp'],
+    answer: 1,
+    explain: 'The secondary injury is the immune response that follows the impact. It can last days, weeks, months, or even years.',
+  },
+  {
+    q: 'How does Gabriel’s lab track whether mice are awake or asleep?',
+    options: ['Special cages that sense breathing, movement, and heart rate', 'By watching them overnight', 'Brain surgery to place sensors', 'Weighing them each morning'],
+    answer: 0,
+    explain: 'The cages use breathing, movement, and heart rate to tell whether a mouse is awake, asleep, or in REM sleep, without hurting the animal.',
+  },
+  {
+    q: 'In Gabriel’s rat memory study, what did the rats have to remember?',
+    options: ['The way out of a maze', 'Which smells they had already found, and where', 'A sound that meant food', 'Which person fed them'],
+    answer: 1,
+    explain: 'Rats had to remember the scents they had smelled and the setting where they smelled them, a test of “what happened where” memory.',
+    link: 'research.html#paper-nah-episodic',
+    linkText: 'See the study →',
+  },
+  {
+    q: 'What first got Gabriel interested in brain injury research?',
+    options: ['A TV show about scientists', 'A teammate’s football injury', 'His own concussion from a car accident', 'A required college class'],
+    answer: 2,
+    explain: 'After a car accident in college, Gabriel had a concussion that made it hard to remember what he learned, and he wanted to know what was happening in his own brain.',
+  },
+  {
+    q: 'According to Gabriel, which organization funds most research in the United States?',
+    options: ['The National Institutes of Health (NIH)', 'Private companies', 'Individual universities', 'State governments'],
+    answer: 0,
+    explain: 'Gabriel says most U.S. research is funded by the NIH. Other funders include the National Science Foundation, the Department of Defense, and smaller organizations.',
+  },
+  {
+    q: 'What does Gabriel suggest people can do to support science?',
+    options: ['Nothing, it’s up to scientists', 'Reach out to their local government and representatives', 'Only donate to large hospitals', 'Avoid talking about research'],
+    answer: 1,
+    explain: 'Contacting your representatives helps, because there’s more good research than funding to support it.',
+    link: 'research.html#take-action',
+    linkText: 'See how to take action →',
+  },
+];
+
 function renderQuiz(rootId = 'quiz', data = QUIZ, endHtml = `<p class="mt-2 text-brand-100">Want to learn more? Visit the <a class="font-semibold text-accent-300 underline" href="medical.html">Medical Information</a> page.</p>`) {
   const root = document.getElementById(rootId);
   if (!root) return;
@@ -404,4 +462,5 @@ setupWordCloud();
 setupChecklist();
 setupCarousel();
 renderQuiz();
+renderQuiz('researcher-quiz-box', RESEARCHER_QUIZ, `<p class="mt-2 text-brand-100">Want to hear it from Gabriel himself? <a class="font-semibold text-accent-300 underline" href="#gabriel-interview">Watch the full interview</a>.</p>`);
 renderQuiz('symptoms-quiz-box', SYMPTOMS_QUIZ, `<p class="mt-2 text-brand-100">Want to review? Go back to the <a class="font-semibold text-accent-300 underline" href="#symptoms">symptoms map</a>, or try the <a class="font-semibold text-accent-300 underline" href="index.html#quiz">quiz on the home page</a>.</p>`);
