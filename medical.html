@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="assets/js/tailwind-config.js?v=7"></script>
+  <script src="assets/js/tailwind-config.js?v=8"></script>
 </head>
 <body class="bg-white font-sans text-slate-800 antialiased">
   <div id="site-header" data-active="medical"></div>
@@ -64,7 +64,7 @@
       <div class="mx-auto max-w-6xl px-4 sm:px-6">
         <div class="max-w-2xl" data-reveal>
           <h2 class="font-display text-4xl font-bold text-brand-900">What are the signs and symptoms of a TBI?</h2>
-          <p class="mt-4 text-lg text-slate-600">These are the symptoms physician assistant Alanna De Sibour sees most often after a concussion. The bigger the word, the more often it comes up. Tap a category to see how symptoms affect different parts of life.</p>
+          <p class="mt-4 text-lg text-slate-600">These are the symptoms physician assistant Alanna De Sibour sees most often after a concussion. The bigger the word, the more often it comes up. Tap a category to see how symptoms affect different parts of life, including the ones that can last long-term.</p>
         </div>
 
         <div class="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter symptoms">
@@ -72,6 +72,7 @@
           <button data-filter="body" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Body</button>
           <button data-filter="thinking" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Thinking &amp; memory</button>
           <button data-filter="mood" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Mood &amp; emotions</button>
+          <button data-filter="longterm" aria-pressed="false" class="rounded-full bg-white px-5 py-2 text-sm font-semibold text-brand-800 shadow-sm ring-1 ring-brand-200 transition">Long-term</button>
         </div>
 
         <!-- Each word: data-group = body | thinking | mood. Change text size to change emphasis. -->
@@ -87,6 +88,9 @@
           <span data-group="mood" class="text-2xl text-accent-600 transition duration-300">extra angry</span>
           <span data-group="thinking" class="text-2xl text-brand-600 transition duration-300">not feeling 100% there</span>
           <span data-group="thinking" class="text-2xl text-brand-700 transition duration-300">memory problems<sup class="ml-0.5 text-base text-accent-500">★</sup></span>
+          <span data-group="longterm" class="text-4xl font-bold italic text-brand-900 transition duration-300 sm:text-5xl">post-trauma vision syndrome</span>
+          <span data-group="longterm" class="text-2xl italic text-accent-600 transition duration-300">blurry or double vision</span>
+          <span data-group="longterm" class="text-2xl italic text-brand-700 transition duration-300">worse symptoms with each concussion</span>
         </div>
 
         <!-- Research spotlight: connects the word cloud to papers on the Research page -->
@@ -205,7 +209,7 @@
         <div class="text-center" data-reveal>
           <p class="text-sm font-bold uppercase tracking-[0.2em] text-accent-300">Quiz</p>
           <h2 class="mt-2 font-display text-4xl font-bold">Identification of Symptoms Quiz</h2>
-          <p class="mt-3 text-brand-200">Five quick questions based on the interview with Alanna De Sibour, PA.</p>
+          <p class="mt-3 text-brand-200">Ten quick questions based on the interview with Alanna De Sibour, PA.</p>
         </div>
         <div id="symptoms-quiz-box" class="mx-auto mt-10 max-w-3xl rounded-3xl bg-[linear-gradient(135deg,#2e1c66,#4f35a0)] p-8 shadow-2xl ring-1 ring-white/10" data-reveal></div>
         <p class="mt-4 text-center text-sm text-brand-200">No sign-up, and your score isn't saved.</p>
@@ -242,6 +246,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="assets/js/site.js?v=7"></script>
+  <script src="assets/js/site.js?v=8"></script>
 </body>
 </html>
