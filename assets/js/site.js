@@ -147,7 +147,6 @@ function setupWordCloud() {
       const show = f === 'all' || w.dataset.group === f;
       w.classList.toggle('opacity-20', !show);
       w.classList.toggle('blur-[1px]', !show);
-      w.classList.toggle('scale-110', show && f !== 'all');
     });
   }));
 }
