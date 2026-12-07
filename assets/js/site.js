@@ -224,7 +224,7 @@ const QUIZ = [
     link: 'research.html#paper-screens',
   },
   {
-    q: 'In a 2025 study of rats, how long did a mild brain injury disrupt memory for "what happened where"?',
+    q: 'In a 2025 study of rats, how long did a mild brain injury disrupt episodic memory?',
     options: ['About four days, then it recovered', 'It never recovered', 'It had no effect'],
     answer: 0,
     explain: 'Memory performance dropped for the first four days after injury, then recovered by days 5–8. This study is a preprint, so it hasn’t been peer reviewed yet.',
