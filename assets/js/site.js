@@ -237,40 +237,83 @@ const QUIZ = [
 */
 const SYMPTOMS_QUIZ = [
   {
-    q: 'True or false: a person with a TBI may have emotional changes, like irritability, more sadness, or anxiety.',
-    options: ['True', 'False'],
-    answer: 0,
-    explain: 'Mood changes are common. Alanna De Sibour, PA, says people often feel more emotional, extra tearful, or extra angry after a concussion.',
-    link: 'medical.html#symptoms',
-    linkText: 'See the symptoms map →',
-  },
-  {
-    q: 'Does a person have to have all of these symptoms to have a concussion?',
-    options: ['Yes', 'No'],
-    answer: 1,
-    explain: 'Everyone’s concussion is different. Someone might have only a few symptoms, and which ones they have can vary a lot from person to person.',
-  },
-  {
-    q: 'What is the most common physical symptom of a concussion?',
-    options: ['Increased appetite', 'Death', 'Headache', 'Irritability'],
+    q: 'What is the neurocognitive disorder associated with a chronic concussion?',
+    options: ['Post-traumatic headache (PTH)', 'Traumatic brain injury (TBI)', 'Post-concussion syndrome (PCS)', 'Central nervous system (CNS)'],
     answer: 2,
-    explain: 'Headache is the most common physical symptom. That’s why it’s the biggest word on the symptoms map.',
-    link: 'medical.html#symptoms',
-    linkText: 'See the symptoms map →',
-  },
-  {
-    q: 'Which of these are cognitive (thinking) changes that can come with a TBI?',
-    options: ['Light sensitivity', 'Difficulty concentrating', 'Confusion', 'Fatigue'],
-    answer: [1, 2],
-    explain: 'Difficulty concentrating and confusion both affect thinking. Light sensitivity and fatigue are physical symptoms.',
-  },
-  {
-    q: 'What is the condition called when concussion symptoms last for a long time?',
-    options: ['Central nervous system (CNS)', 'Post-concussion syndrome (PCS)', 'Traumatic brain injury (TBI)', 'Post-traumatic headache (PTH)'],
-    answer: 1,
-    explain: 'Post-concussion syndrome (PCS) is when symptoms like headaches, dizziness, and trouble concentrating last for weeks, months, or longer. Problems such as post-trauma vision syndrome can be part of it.',
+    explain: 'Post-concussion syndrome (PCS) is when concussion symptoms, like headaches, dizziness, and trouble concentrating, last for weeks, months, or longer.',
     link: 'medical.html#long-term',
     linkText: 'Learn about long-term symptoms →',
+  },
+  {
+    q: 'What are some common symptoms of a concussion?',
+    options: ['Headache', 'Death', 'Increased appetite', 'Sensitivity to light', 'Nausea'],
+    answer: [0, 3, 4],
+    multi: true,
+    explain: 'Headache, sensitivity to light, and nausea are all common concussion symptoms that Alanna sees in her patients.',
+    link: 'medical.html#symptoms',
+    linkText: 'See the symptoms map →',
+  },
+  {
+    q: 'True or false: a person with a TBI may experience emotional changes, such as increased sadness or anger.',
+    options: ['True', 'False'],
+    answer: 0,
+    explain: 'Mood changes are common. Alanna says people often feel more emotional, extra tearful, or extra angry after a concussion.',
+    link: 'medical.html#symptoms',
+    linkText: 'See the symptoms map →',
+  },
+  {
+    q: 'What evaluation does Alanna use to assess concussions in her office?',
+    options: ['Sport Concussion Assessment Tool (SCAT)', 'Faces pain rating scale', 'Sport Concussion Office Assessment Tool (SCOAT)', 'Numerical rating scale'],
+    answer: 2,
+    explain: 'The SCOAT is used by health care professionals in a clinic or office. The SCAT is a similar tool, but it’s meant for checking athletes right after an injury, like on the sideline.',
+    link: 'medical.html#treatment',
+    linkText: 'Learn about the SCOAT6 →',
+  },
+  {
+    q: 'True or false: a person must experience all of the symptoms in the video to have a concussion.',
+    options: ['True', 'False'],
+    answer: 1,
+    explain: 'Every concussion is different. Someone might have only a few symptoms, and which ones they have can vary a lot from person to person.',
+  },
+  {
+    q: 'What is the recommended treatment for a concussion?',
+    options: ['Rest', 'Return to contact sports', 'No excessive screen time', 'Nothing'],
+    answer: [0, 2],
+    multi: true,
+    explain: 'There’s no formal treatment, but resting a reasonable amount, getting good sleep, and limiting screen time help the brain recover. Contact sports wait until a doctor clears you.',
+    link: 'medical.html#treatment',
+    linkText: 'See the treatment map →',
+  },
+  {
+    q: 'Can someone have more than one concussion in their lifetime?',
+    options: ['Yes', 'No'],
+    answer: 0,
+    explain: 'Yes. Having one concussion doesn’t protect you from another, which is why prevention and a careful return to activity matter.',
+  },
+  {
+    q: 'What is the biggest way to prevent concussions discussed in the interview?',
+    options: ['Hit your head again', 'Avoid all physical activity', 'Wear a helmet', 'Eat more protein'],
+    answer: 2,
+    explain: 'Wearing a helmet is the biggest prevention step Alanna recommends.',
+    link: 'medical.html#prevention',
+    linkText: 'See prevention tips →',
+  },
+  {
+    q: 'What are some long-term effects of multiple concussions?',
+    options: ['Symptoms can get more severe with each concussion', 'There are none', 'Losing the ability to walk and talk', 'Paralysis', 'Post-trauma vision syndrome'],
+    answer: [0, 4],
+    multi: true,
+    explain: 'With more concussions, symptoms can get more severe each time. Some people also develop long-lasting problems like post-trauma vision syndrome.',
+    link: 'medical.html#long-term',
+    linkText: 'Learn about long-term symptoms →',
+  },
+  {
+    q: 'Should athletes follow a gradual return-to-play process?',
+    options: ['Yes', 'No'],
+    answer: 0,
+    explain: 'Yes. Athletes should go step by step, moving on only when symptoms don’t get worse, and get cleared by a doctor before contact sports.',
+    link: 'medical.html#return-to-activity',
+    linkText: 'See the return-to-activity steps →',
   },
 ];
 
@@ -297,30 +340,59 @@ function renderQuiz(rootId = 'quiz', data = QUIZ, endHtml = `<p class="mt-2 text
         <span class="flex gap-1">${data.map((_, n) => `<span class="h-1.5 w-6 rounded-full ${n <= i ? 'bg-accent-400' : 'bg-white/20'}"></span>`).join('')}</span>
       </div>
       <p class="mt-4 font-display text-2xl font-bold text-white">${item.q}</p>
-      ${Array.isArray(item.answer) ? '<p class="mt-1 text-sm text-brand-200">More than one answer is right. Pick one.</p>' : ''}
+      ${item.multi ? '<p class="mt-1 text-sm text-brand-200">Select all that apply, then check your answer.</p>' : Array.isArray(item.answer) ? '<p class="mt-1 text-sm text-brand-200">More than one answer is right. Pick one.</p>' : ''}
       <div class="mt-6 grid gap-3 sm:grid-cols-${item.options.length === 4 ? 2 : Math.min(item.options.length, 3)}">
         ${item.options.map((o, n) => `<button data-n="${n}" class="quiz-opt rounded-xl bg-white/10 px-4 py-3 text-left font-semibold text-white ring-1 ring-white/20 transition hover:bg-white/20">${o}</button>`).join('')}
       </div>
       <div id="${id('feedback')}" class="mt-6"></div>`;
 
-    root.querySelectorAll('.quiz-opt').forEach(btn => {
-      btn.onclick = () => {
-        const correct = isRight(item, Number(btn.dataset.n));
-        if (correct) score++;
-        root.querySelectorAll('.quiz-opt').forEach(b => {
-          b.disabled = true;
-          b.classList.remove('hover:bg-white/20');
-          if (isRight(item, Number(b.dataset.n))) b.classList.add('!bg-emerald-500/30', 'ring-emerald-300');
-        });
-        if (!correct) btn.classList.add('!bg-accent-500/30', 'ring-accent-300');
-        document.getElementById(id('feedback')).innerHTML = `
-          <p class="font-semibold ${correct ? 'text-emerald-300' : 'text-accent-300'}">${correct ? 'Correct!' : 'Not quite.'}</p>
-          <p class="mt-1 text-brand-100">${item.explain}</p>
-          ${item.link ? `<a href="${item.link}" class="mt-2 inline-block text-sm font-semibold text-accent-300 underline hover:text-white">${item.linkText || 'Read the study behind this answer →'}</a>` : ''}
-          <button id="${id('next')}" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < data.length ? 'Next question' : 'See my score'}</button>`;
-        document.getElementById(id('next')).onclick = () => { i++; show(); };
+    const opts = [...root.querySelectorAll('.quiz-opt')];
+    const reveal = (correct, picked) => {
+      if (correct) score++;
+      opts.forEach(b => {
+        b.disabled = true;
+        b.classList.remove('hover:bg-white/20', '!bg-white/30', 'ring-white');
+        const n = Number(b.dataset.n);
+        if (isRight(item, n)) b.classList.add('!bg-emerald-500/30', 'ring-emerald-300');
+        else if (picked.includes(n)) b.classList.add('!bg-accent-500/30', 'ring-accent-300');
+      });
+      document.getElementById(id('feedback')).innerHTML = `
+        <p class="font-semibold ${correct ? 'text-emerald-300' : 'text-accent-300'}">${correct ? 'Correct!' : 'Not quite.'}</p>
+        <p class="mt-1 text-brand-100">${item.explain}</p>
+        ${item.link ? `<a href="${item.link}" class="mt-2 inline-block text-sm font-semibold text-accent-300 underline hover:text-white">${item.linkText || 'Read the study behind this answer →'}</a>` : ''}
+        <button id="${id('next')}" class="mt-4 rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400">${i + 1 < data.length ? 'Next question' : 'See my score'}</button>`;
+      document.getElementById(id('next')).onclick = () => { i++; show(); };
+    };
+
+    if (item.multi) {
+      const picked = new Set();
+      opts.forEach(btn => {
+        btn.setAttribute('aria-pressed', 'false');
+        btn.onclick = () => {
+          const n = Number(btn.dataset.n);
+          picked.has(n) ? picked.delete(n) : picked.add(n);
+          btn.setAttribute('aria-pressed', String(picked.has(n)));
+          btn.classList.toggle('!bg-white/30', picked.has(n));
+          btn.classList.toggle('ring-white', picked.has(n));
+          check.disabled = picked.size === 0;
+        };
+      });
+      const fb = document.getElementById(id('feedback'));
+      fb.innerHTML = `<button id="${id('check')}" disabled class="rounded-full bg-accent-500 px-5 py-2 font-semibold text-brand-900 hover:bg-accent-400 disabled:opacity-40">Check answer</button>`;
+      const check = document.getElementById(id('check'));
+      check.onclick = () => {
+        const want = item.answer;
+        const correct = picked.size === want.length && want.every(n => picked.has(n));
+        reveal(correct, [...picked]);
       };
-    });
+    } else {
+      opts.forEach(btn => {
+        btn.onclick = () => {
+          const n = Number(btn.dataset.n);
+          reveal(isRight(item, n), [n]);
+        };
+      });
+    }
   };
   show();
 }
