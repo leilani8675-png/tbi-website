@@ -348,7 +348,7 @@ const RESEARCHER_QUIZ = [
     q: 'In Gabriel’s rat memory study, what did the rats have to remember?',
     options: ['The way out of a maze', 'Which smells they had already found, and where', 'A sound that meant food', 'Which person fed them'],
     answer: 1,
-    explain: 'Rats had to remember the scents they had smelled and the setting where they smelled them, a test of “what happened where” memory.',
+    explain: 'Rats had to remember the scents they had smelled and the setting where they smelled them, a test of episodic memory.',
     link: 'research.html#paper-nah-episodic',
     linkText: 'See the study →',
   },
