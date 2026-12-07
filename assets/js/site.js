@@ -362,7 +362,7 @@ const RESEARCHER_QUIZ = [
     q: 'According to Gabriel, which organization funds most research in the United States?',
     options: ['The National Institutes of Health (NIH)', 'Private companies', 'Individual universities', 'State governments'],
     answer: 0,
-    explain: 'Gabriel says most U.S. research is funded by the NIH. Other funders include the National Science Foundation, the Department of Defense, and smaller organizations.',
+    explain: 'Gabriel says most U.S. research is funded by the NIH. Other funders include the National Science Foundation and smaller organizations.',
   },
   {
     q: 'What does Gabriel suggest people can do to support science?',
